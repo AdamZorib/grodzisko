@@ -390,7 +390,7 @@ Miejsce urzędu stanu cywilnego od 1874 roku. [29](https://www.digitale-sammlun
 
 Stąd dojeżdżał pastor. Dziś siedziba sołectwa. [15](https://archive.org/details/10000859bsb/page/n335/mode/1up) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Łoża](https://adamzorib.github.io/loza/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Grodzisku z mapy
 
