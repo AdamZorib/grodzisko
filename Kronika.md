@@ -96,7 +96,7 @@ Ogłoszenie z rysopisem nieznajomego spod Rittersbergu. [18](https://www.digita
 
 ### Trzysta owiec za dużo
 
-Właścicielem był wtedy Tuisko Hermann Adolph Köhne. W latach czterdziestych król dał mu szlachectwo. Zawdzięczał je teściowi, porucznikowi von Wrancke-Deminskiemu, który go usynowił. [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) W czerwcu 1844 roku nowy pan von Wrancke-Deminski ogłosił, że sprzeda trzysta owiec matek i jagniąt, bo ma ich za dużo. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
+Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Köhne. W latach czterdziestych król dał mu szlachectwo. Zawdzięczał je teściowi, porucznikowi von Wrancke-Deminskiemu, który go usynowił. [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) W czerwcu 1844 roku nowy pan von Wrancke-Deminski ogłosił, że sprzeda trzysta owiec matek i jagniąt, bo ma ich za dużo. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
 ![Trzysta owiec](assets/owce1844.webp)
 
@@ -106,7 +106,7 @@ W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a 
 
 ### Garsk: zagroda numer cztery
 
-Na mapie z około 1800 roku Garska jeszcze nie ma. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) W 1829 roku jest już „kolonia Gerzberg”. [17](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537) Wokół roku 1845 miała dziesięć domów i 48 mieszkańców. [24](https://www.digitale-sammlungen.de/de/view/bsb11416180?page=582) Dla pastora z Olszanowa oznaczała dodatkową drogę. Za każdy przyjazd z posługą dostawał korzec owsa albo dziesięć srebrnych groszy. [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
+Na mapie z około 1800 roku Garska jeszcze nie ma. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) W 1829 roku jest już „kolonia Gerzberg”. [17](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537) Około 1845 roku miała dziesięć domów i 48 mieszkańców. [24](https://www.digitale-sammlungen.de/de/view/bsb11416180?page=582) Dla pastora z Olszanowa oznaczała dodatkową drogę. Za każdy przyjazd z posługą dostawał korzec owsa albo dziesięć srebrnych groszy. [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
 
 We wrześniu 1847 roku sąd sprzedawał tu gospodarstwo Heinricha Friedricha Böhma: 32 morgi, czyli osiem hektarów. Wszystkie budynki wyceniono na 90 talarów. [25](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472) Dlaczego Böhm stracił ziemię, ogłoszenie nie mówi.
 
@@ -234,7 +234,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1648** — Zychcki płaci od dwóch włók. [8](https://www.digitale-sammlungen.de/de/view/bsb11523039?page=647)
 
-**1776** — Czartoryski oddaje majątek Flemmingowi. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
+**1776** — Pruski wykaz: Czartoryski podarował majątek Flemmingowi. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28)
 
 **1778** — Dzwon odlany w Szczecinku. [57](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/46108)
 
