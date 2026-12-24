@@ -8,7 +8,7 @@ Ta kronika opowiada o dwóch małych osadach. Grodzisko leży przy skrzyżowani
 
 ### Osada, nie gród
 
-Nazwa każe szukać tu wałów. Mapy z trzech stuleci żadnego nie pokazują. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [31](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1966 roku konserwator wpisał do rejestru zabytków w Grodzisku „osadę otwartą”, czyli bez umocnień. Mieszkali w niej ludzie, których archeolodzy zaliczają do kultury łużyckiej i pomorskiej. To było ponad dwa tysiące lat temu, na długo przed grodami Słowian. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) Prawdziwe grodziska są w sąsiednim Krępsku.
+Nazwa każe szukać tu wałów. Mapy z trzech stuleci żadnego nie pokazują. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [31](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1966 roku konserwator wpisał do rejestru zabytków w Grodzisku „osadę otwartą”, czyli bez umocnień. Mieszkali w niej ludzie, których archeolodzy zaliczają do kultury łużyckiej i pomorskiej. To było ponad dwa tysiące lat temu, na długo przed grodami Słowian. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) Prawdziwe grodziska są w sąsiednim [Krępsku](https://adamzorib.github.io/krepsk/).
 
 ![Osada tu, grodzisko tam](assets/zabytki1966.webp)
 
@@ -303,7 +303,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 88 | 11 dymów. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
-| 1868 | 85 | 9 domów. Data wydania książki, liczby są trochę starsze. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/2up) |
+| przed 1867 | 85 | 9 domów. Druk z 1868 roku. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/2up) |
+| 1867 | 130 | W Garsku 94 osoby, w Zalesiu 121. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 102 | 10 domów. W samym Grodzisku 80 osób, w folwarku Hütten 22. W Garsku 76 osób, w Zalesiu 115. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 112 | 52 mężczyzn i 60 kobiet. W Garsku 58 osób. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1895 | 108 | 96 ewangelików i 12 katolików. W Garsku 66 osób. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 101 | Pięcioro katolików mówiło po polsku. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
@@ -357,7 +359,7 @@ W niemieckich wykazach szukaj zestawu *Rittersberg, Kreis Schlochau*, a dla Ga
 
 Od 1874 roku wszystkie trzy miejsca miały urząd stanu cywilnego w Gockowie (*Gotzkau*). [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Wcześniejsze wpisy ewangelickie są od 1691 roku we wspólnych księgach Olszanowa. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Od 1894 roku Grodzisko i Zalesie należały do pastora w Rzeczenicy, Garsk pozostał przy Olszanowie. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -685,7 +687,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Friedrich Wilhelm Kasiski, Wikipedia (de)](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) · DE  
    Major, badacz szyfrów i zbieracz starożytności, ur. 1805 w Człuchowie, zm. 1881 w Szczecinku. — Opracowanie wtórne · odczyt XII 2026
 
-77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+77. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   S. 490–491, nr 163 „Rittersberg”: 102 osoby, 10 domów; w 1867 roku 130 osób. Garsk: s. 484–485, nr 34 „Gertzberg”. Zalesie: s. 490–491, nr 162 „Richenwalde”. — Odczyt ze skanu · XII 2026
+
+78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
