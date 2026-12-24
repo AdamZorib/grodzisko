@@ -138,7 +138,7 @@ Mapa sztabowa: Rittersberg, Hütten, Gertzberg i Richenwalde z cegielnią. [31
 
 ### Sto osób i trochę
 
-Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Garsk miał 58, potem 66. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał 58, potem 66. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ### Sukno i żurawie
 
@@ -311,7 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 101 | Pięcioro katolików mówiło po polsku. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
 | 1910 | 107 | 78 ewangelików i 29 katolików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
 | 1925 | 147 | Odczyt wtórny. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
-| przed 1945 | 86 | Cała gmina, 17 gospodarstw domowych. Rok nieznany. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) |
+| 1933 | 129 | Spis powszechny. Cała gmina. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 86 | Cała gmina, 17 gospodarstw domowych. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2009 | 15 | W Garsku 39 osób. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) |
 | 2025 | 13 | W Garsku 24 osoby. [75](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
@@ -359,7 +360,7 @@ W niemieckich wykazach szukaj zestawu *Rittersberg, Kreis Schlochau*, a dla Ga
 
 Od 1874 roku wszystkie trzy miejsca miały urząd stanu cywilnego w Gockowie (*Gotzkau*). [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Wcześniejsze wpisy ewangelickie są od 1691 roku we wspólnych księgach Olszanowa. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Od 1894 roku Grodzisko i Zalesie należały do pastora w Rzeczenicy, Garsk pozostał przy Olszanowie. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [78](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -690,7 +691,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 77. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 490–491, nr 163 „Rittersberg”: 102 osoby, 10 domów; w 1867 roku 130 osób. Garsk: s. 484–485, nr 34 „Gertzberg”. Zalesie: s. 490–491, nr 162 „Richenwalde”. — Odczyt ze skanu · XII 2026
 
-78. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Rittersberg: 1925: 147, 1933: 129, 1939: 86. — Sprawdzono ze źródłem · XII 2026
+
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
