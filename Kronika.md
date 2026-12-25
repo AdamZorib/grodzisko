@@ -56,7 +56,7 @@ Pewne wiadomości o samej wsi zaczynają się w siedemnastym wieku. Synod kato
 
 ### Zalesie: 55 włók i nikogo
 
-W sąsiednim Zalesiu poborca w 1570 roku zapisał po łacinie, że wieś ma 55 włók „i jest pusta”. Szlachcic Silvester Weidelstede płacił tylko od czterech. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=259) Jego ród gospodarował tam jeszcze trzysta lat później. [26](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=381)
+W sąsiednim Zalesiu poborca w 1570 roku zapisał po łacinie, że wieś ma 55 włók „i jest pusta”. Szlachcic Silvester Weidelstede płacił tylko od czterech. [7](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf#page=259) W 1857 roku właściciel Zalesia też nazywał się von Wedelstädt. [26](https://www.digitale-sammlungen.de/de/view/bsb10014929?page=381)
 
 W 1653 roku stała w Zalesiu drewniana kaplica, którą protestanci musieli oddać katolikom. Ksiądz przyjeżdżał do niej z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), ale mieszkańcy byli luteranami. Czterdzieści lat później kaplica była spalona. [9](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=81)
 
