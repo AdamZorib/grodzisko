@@ -120,7 +120,7 @@ Kilkanaście lat później mieszkał w Garsku Carl Friedrich Siewert, tkacz ada
 
 ### Bankierzy na pagórkach
 
-W 1885 roku Rittersberg kupił Oskar Julius von Livonius, urodzony w Czarnem. Zapłacił 126 tysięcy marek. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Już pod koniec 1888 roku majątek należał do spółdzielczego towarzystwa hipotecznego ze Szczecina, czyli banku pożyczającego pod zastaw ziemi. Bank wolałby pieniądze. Wyceniono mu te 485 hektarów na prawie 133 tysiące marek. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) W marcu 1890 roku berlińska gazeta podała, że rozmowy o sprzedaży „dotąd nie doprowadziły do umowy”. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
+W 1874 roku mieszkał tu von Gostkowski, zastępca urzędnika stanu cywilnego. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1885 roku Rittersberg kupił Oskar Julius von Livonius, urodzony w Czarnem. Zapłacił 126 tysięcy marek. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Już pod koniec 1888 roku majątek należał do spółdzielczego towarzystwa hipotecznego ze Szczecina, czyli banku pożyczającego pod zastaw ziemi. Bank wolałby pieniądze. Wyceniono mu te 485 hektarów na prawie 133 tysiące marek. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) W marcu 1890 roku berlińska gazeta podała, że rozmowy o sprzedaży „dotąd nie doprowadziły do umowy”. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
 
 ![Kłopot w sprawozdaniu](assets/bank1890.webp)
 
