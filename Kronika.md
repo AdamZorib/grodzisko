@@ -8,7 +8,7 @@ Ta kronika opowiada o dwóch małych osadach. Grodzisko leży przy skrzyżowani
 
 ### Osada, nie gród
 
-Nazwa każe szukać tu wałów. Mapy z trzech stuleci żadnego nie pokazują. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [31](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1966 roku konserwator wpisał do rejestru zabytków w Grodzisku „osadę otwartą”, czyli bez umocnień. Mieszkali w niej ludzie, których archeolodzy zaliczają do kultury łużyckiej i pomorskiej. To było ponad dwa tysiące lat temu, na długo przed grodami Słowian. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) Prawdziwe grodziska są w sąsiednim [Krępsku](https://adamzorib.github.io/krepsk/).
+Nazwa każe szukać tu wałów. Mapy z trzech stuleci żadnego nie pokazują. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [31](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) W 1966 roku konserwator wpisał do rejestru zabytków w Grodzisku „osadę otwartą”, czyli bez umocnień. Mieszkali w niej ludzie, których archeolodzy zaliczają do kultury łużyckiej i pomorskiej. To było ponad dwa tysiące lat temu, na długo przed grodami Słowian. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) Prawdziwe grodziska są w sąsiednim Krępsku.
 
 ![Osada tu, grodzisko tam](assets/zabytki1966.webp)
 
@@ -162,6 +162,12 @@ Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku
 
 19 lipca 1897 roku artyleria z poligonu w Czarnem strzelała ostrą amunicją. Granicę zamkniętego terenu wyznaczały między innymi Olszanowo, Grodzisko i Zalesie. [41](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161) Trzy lata później znowu zamknięto drogi. Gazeta ostrzegała, żeby nie podnosić niewybuchów. [43](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825)
 
+### Prosię, które chodziło za panią
+
+W Rittersberger Hütte, najpewniej jednej z osad wokół Grodziska, mieszkali robotnicy Steinke. Mieli prosię, które jadło z ręki i chodziło za swoją panią. 9 czerwca 1898 roku zniknęło. Nazajutrz sprzedało je na targu w Człuchowie dwóch braci z Olszanowa. Przed sądem mówili, że kupili sześć prosiąt od Fincka z Grodziska i to jest jedno z nich. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+Sąd im nie uwierzył. Dostali po trzy tygodnie więzienia. Resztę tej historii opowiada [kronika Krępska](https://adamzorib.github.io/krepsk/#prosie1898), bo stamtąd była kobieta, która prosię kupiła.
+
 ### Sto osób i trochę
 
 Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał 58, potem 66. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
@@ -307,6 +313,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 **19 VII 1897** — Ostre strzelanie w okolicy. [41](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
+
+**9 VI 1898** — Znika oswojone prosię państwa Steinke. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
 **6 XI 1900** — Zalesie na sprzedaż. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
 
@@ -768,6 +776,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Wikipedia (de), Elvira Castner](https://de.wikipedia.org/wiki/Elvira_Castner) · DE  
    Córka Mathilde Nadal; dentystka po studiach w Baltimore, 1 X 1894 otworzyła szkołę ogrodniczą dla kobiet; ogrodem rodziców zajmowała się matka. — Opracowanie wtórne · odczyt XII 2026
+
+88. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
+   Proces o oswojone prosię małżonków Steinke z Rittersberger Hütte. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
