@@ -100,6 +100,10 @@ Ogłoszenie z rysopisem nieznajomego spod Rittersbergu. [18](https://www.digita
 
 ### Trzysta owiec za dużo
 
+W 1817 roku majątek miał najpewniej Jakob Nadal. W sierpniu urodziła mu się w Rittersbergu córka Mathilde. Wyszła za aptekarza z Sępólna i miała z nim dwanaścioro dzieci. Trzy córki zostały dentystkami. Mathilde zmarła w Berlinie, mając osiemdziesiąt lat. [84](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up)
+
+Najbardziej znana była Elvira Castner. Skończyła studia w Baltimore, w Ameryce, i leczyła zęby w Berlinie. W 1894 roku otworzyła szkołę ogrodniczą dla kobiet. O roślinach uczyła ją w dzieciństwie matka, która sama zajmowała się ogrodem. [87](https://de.wikipedia.org/wiki/Elvira_Castner)
+
 Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Köhne. W latach czterdziestych król dał mu szlachectwo. Zawdzięczał je teściowi, porucznikowi von Wrancke-Deminskiemu, który go usynowił. [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) W czerwcu 1844 roku nowy pan von Wrancke-Deminski ogłosił, że sprzeda trzysta owiec matek i jagniąt, bo ma ich za dużo. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
 ![Trzysta owiec](assets/owce1844.webp)
@@ -107,6 +111,16 @@ Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Kö
 „Można je obejrzeć w każdej chwili”. Podpisał właściciel, świeżo upieczony szlachcic. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
 W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a mały dzwon wisiał obok, w osobnej dzwonnicy. Pastor, który opisywał kościoły w całej prowincji, zanotował: „wnętrze ubogie”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Należeli do niego ewangelicy aż z Gwieździna. [21](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=278) W 1853 roku wyszła tu za mąż córka właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
+
+### Ser na poziomie
+
+W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napisał, że jest coraz lepszy, ale zmienia się to powoli. Sera z Żuław raczej nie wyprze. Z delikatniejszymi serami z Pomorza mógłby wygrać, gdyby był tak dobry jak ten, który już się robi „w powiecie człuchowskim (w Rittersbergu)”. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+
+![Ser z Rittersbergu](assets/ser-1846.webp)
+
+Opis sąsiedniego powiatu chojnickiego chwali ser „w Rittersbergu”, dzisiejszym Grodzisku. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+
+To jedyna pochwała tutejszego wyrobu, jaką znamy. Majątek miał wtedy von Wrancke-Deminski, ten od trzystu owiec. Czy był to ser owczy, czy krowi, autor nie napisał.
 
 ### Garsk: zagroda numer cztery
 
@@ -119,6 +133,10 @@ We wrześniu 1847 roku sąd sprzedawał tu gospodarstwo Heinricha Friedricha B�
 Sąd w Człuchowie zapowiada sprzedaż gospodarstwa numer 4 w Görzbergu, czyli w Garsku. [25](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472)
 
 Kilkanaście lat później mieszkał w Garsku Carl Friedrich Siewert, tkacz adamaszku, czyli tkaniny z wzorem widocznym pod światło. W 1866 roku sąsiedzi wybrali go na rozjemcę. Miał godzić skłóconych, zanim pójdą do sądu. [28](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=110)
+
+### Woźnica idzie do sądu
+
+Woźnica August Hinkelmann z Rittersbergu chciał się ożenić z Charlotte Krüger, córką robotnika z [Przechlewa](https://adamzorib.github.io/przechlewo/). W czerwcu 1863 roku zawarli w sądzie w Człuchowie umowę. Nie będą mieli wspólnego majątku. To, co Charlotte wniesie do małżeństwa, zostanie jej. Zgodził się na to jej ojciec. [85](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) Ile miała, ogłoszenie nie mówi.
 
 ## 1871–1918 · Majątek, który trudno było sprzedać
 
@@ -135,6 +153,10 @@ Kupiec się w końcu znalazł. Od 1891 do 1912 roku gospodarował tu Paul Finc
 ![Cztery osady wśród pagórków](assets/mapa1874.webp)
 
 Mapa sztabowa: Rittersberg, Hütten, Gertzberg i Richenwalde z cegielnią. [31](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+
+### Pastor z Rzeczenicy
+
+Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [86](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
 ### Armaty między wsiami
 
@@ -163,6 +185,16 @@ Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzg
 ![Pole głazów](assets/glazy1900.webp)
 
 Kamienie zostawione przez lądolód między Olszanowem a Zalesiem. Fot. Günther Maas. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
+
+### Licencja numer 379
+
+Oskar von Livonius miał Rittersberg najwyżej cztery lata. W tym czasie, w 1887 roku, urodził mu się tu syn Joachim Friedrich. [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Chłopiec został oficerem i nauczył się latać. 17 kwietnia 1913 roku na lotnisku w Halberstadt dostał licencję pilota numer 379. Egzamin zdał na dwupłatowcu marki Bristol. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+
+![Licencja numer 379](assets/lotnik-1913.webp)
+
+Joachim Friedrich von Livonius na liście niemieckich pilotów. Miejsce urodzenia: „Rittersberg (Westpr.)”. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+
+Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako porucznik pułku grenadierów. Miał 27 lat. Dwa lata później w Karpatach poległ jego młodszy brat Hans-Henning. [82](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) Czy Joachim latał na wojnie, źródła nie mówią.
 
 ## 1918–1945 · Pięć gospodarstw, dwa majątki i mały dzwon
 
@@ -256,9 +288,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1846** — Nowy kościół. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
+**1846** — Druk chwali ser z Rittersbergu. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+
 **6 IX 1847** — Licytacja zagrody Böhma. [25](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472)
 
 **24 V 1853** — Ślub córki właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
+
+**19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [85](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
 
 **1866** — Tkacz Siewert zostaje rozjemcą. [28](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=110)
 
@@ -277,6 +313,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XI 1906** — Pożar stajni i stodoły. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
 
 **1 XII 1910** — Spis: 107 mieszkańców Grodziska. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+
+**17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 **17 X 1928** — Zalesie i Gockowo w jednej gminie. [59](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -338,11 +376,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Aemilius Hencke** — właściciel od 1777 roku
 
+**Jakob Nadal** — najpewniej właściciel w 1817 roku
+
 **Tuisko Hermann Adolph Köhne von Wrancke-Deminski** — właściciel w połowie XIX wieku
 
 **Heinrich Friedrich Böhm** — gospodarz z Garska, 1847 rok
 
 **Carl Friedrich Siewert** — tkacz adamaszku z Garska, rozjemca
+
+**August Hinkelmann** — woźnica, 1863 rok
 
 **Friedrich Wilhelm Kasiski** — major, znawca szyfrów, badacz kurhanów
 
@@ -351,6 +393,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Ignacy Skrzypek** — archeolog, ustalił miejsce znaleziska
 
 **Oskar Julius von Livonius** — właściciel od 1885 roku
+
+**Joachim Friedrich von Livonius** — pilot urodzony w Grodzisku
 
 **Paul Finck** — właściciel w latach 1891–1912
 
@@ -703,6 +747,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48) · DE  
    S. 47: album uczniów gimnazjum, wpis z 1797 roku. — Odczyt ze skanu · XII 2026
+
+81. [Jahrbuch des Deutschen Luftfahrer-Verbandes 1914, lista pilotów](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up) · DE  
+   S. 128, poz. 306: v. Livonius, Joachim Friedrich, porucznik, ur. 2 I 1887 Rittersberg (Westpr.), dwupłatowiec Bristol, lotnisko Halberstadt, licencja nr 379 z 17 IV 1913. — Odczyt ze skanu · XII 2026
+
+82. [A. v. Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) · DE  
+   S. 185 i następna: Joachim Friedrich v. Livonius, ur. w Rittersbergu, porucznik 4. pułku grenadierów, zginął 15 XI 1914 pod Gołdapią; brat Hans-Henning ur. 1894 w Szczecinku, zginął 16 IX 1916 w Karpatach; rodzice Oscar i Jane. — Odczyt ze skanu · XII 2026
+
+83. [Statistik des Conitzer Kreises nebst einem Ortschafts-Verzeichniß, 1846](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up) · DE  
+   S. 41: wyrób sera; poziom osiągnięty „już w powiecie człuchowskim (w Rittersbergu)”. — Odczyt ze skanu · XII 2026
+
+84. [Genealogisches Handbuch bürgerlicher Familien, t. 155 (Deutsches Geschlechterbuch), rodzina Castner](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up) · DE  
+   Mathilde Nadal ur. w Rittersbergu 23 VIII 1817; ojciec Jakob Nadal (1769–1846), „Gutsbesitzer zu Rittersberg”. — Tekst rozpoznany maszynowo · XII 2026
+
+85. [Amtsblatt der Regierung zu Marienwerder, dodatek ogłoszeniowy do nr 26, 1 VII 1863](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) · DE  
+   Umowa przedślubna: woźnica August Hinkelmann z Rittersbergu i Charlotte Krüger z Przechlewa, 19 VI 1863. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Amtsblatt der Regierung zu Marienwerder, nr 44, 1894](https://archive.org/details/pbc.gda.pl.Nr_44_75146) · DE  
+   Urzędowe ogłoszenie nr 15, dokument z 10 X 1894: ewangelickie gminy Rittersberg i Gockowo odłączone od Olszanowa i połączone z nową parafią w Rzeczenicy od 1 XI 1894. — Tekst rozpoznany maszynowo · XII 2026
+
+87. [Wikipedia (de), Elvira Castner](https://de.wikipedia.org/wiki/Elvira_Castner) · DE  
+   Córka Mathilde Nadal; dentystka po studiach w Baltimore, 1 X 1894 otworzyła szkołę ogrodniczą dla kobiet; ogrodem rodziców zajmowała się matka. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
