@@ -16,7 +16,7 @@ Urzędowy wykaz zabytków. W Grodzisku „osada otwarta”, w Krępsku „grod
 
 ### Siedem kopców przed bukowym lasem
 
-Friedrich Wilhelm Kasiski urodził się w Człuchowie i był majorem piechoty. W 1863 roku wydał książkę o łamaniu szyfrów. Jego metody uczą do dziś. [76](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) Na starość szukał innych tajemnic. Rozkopał między innymi kurhany przy drodze z Zalesia do Grodziska. Kopców było siedem. Największy, obstawiony kamieniami, okazał się prawie pusty. W drugim leżały dwie dobrze zachowane czaszki, a przy jednej kawałek pierścionka z brązu. [3](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=79)
+Friedrich Wilhelm Kasiski urodził się w [Człuchowie](https://adamzorib.github.io/czluchow/) i był majorem piechoty. W 1863 roku wydał książkę o łamaniu szyfrów. Jego metody uczą do dziś. [76](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) Na starość szukał innych tajemnic. Rozkopał między innymi kurhany przy drodze z Zalesia do Grodziska. Kopców było siedem. Największy, obstawiony kamieniami, okazał się prawie pusty. W drugim leżały dwie dobrze zachowane czaszki, a przy jednej kawałek pierścionka z brązu. [3](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=79)
 
 ![Groby na wzgórzu](assets/kurhany1881.webp)
 
