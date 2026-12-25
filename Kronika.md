@@ -84,6 +84,10 @@ Rittersberg w pruskim spisie miejscowości: szlachecka wieś i folwark z lute
 
 Mapa Schroettera. W lesie na południe od wsi trzy razy pojawia się słowo Hütte, czyli huta. Garska jeszcze nie ma. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
+### Lekarz w Elblągu
+
+Carl David Hencke był synem właściciela majątku Rittersberg, najpewniej Grodziska. Urodził się w marcu 1785 roku. Gdy miał dwanaście lat, poszedł do gimnazjum w Szczecinku. Na Wielkanoc 1802 roku pojechał do Berlina, do szkoły dla lekarzy wojskowych. Umarł w 1822 roku jako lekarz powiatowy w Elblągu. [80](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48)
+
 ### Chłopak na drodze
 
 Jesienią 1835 roku na drodze pod Rittersbergiem zatrzymano chłopaka. Miał około dziewiętnastu lat i ani jednego dokumentu. Mówił językiem, którego nikt nie rozumiał, „przypuszczalnie polskim albo rosyjskim”. Próbowano na migi. Też nic. [18](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=670)
@@ -696,6 +700,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+80. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48) · DE  
+   S. 47: album uczniów gimnazjum, wpis z 1797 roku. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
