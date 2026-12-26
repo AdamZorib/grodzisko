@@ -902,7 +902,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 11: przymusowa sprzedaż majątku Rittersberg. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 102. [Königlich Preußischer Staats-Anzeiger, 20 III 1866](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XQVKXHPQ3GGBAGM6C2YYHFEXRE5JPERZ?issuepage=13) · DE  
-   s. 13: ponowna licytacja majątku Rittersberg — Tekst rozpoznany maszynowo · XII 2026
+   s. 13: ponowna licytacja majątku Rittersberg — Odczyt ze skanu · XII 2026
 
 103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
    s. 38: spółka do uboju i sprzedaży bydła w Człuchowie. Skan obejrzany — Odczyt ze skanu · XII 2026
@@ -911,13 +911,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 5: zaręczyny Erny Finck i Ernsta Judela. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 105. [Deutsche Tageszeitung (Berlin), 25 II 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) · DE  
-   s. 4: Marie Kuhse szuka gospodyni — Tekst rozpoznany maszynowo · XII 2026
+   s. 4: Marie Kuhse szuka gospodyni — Odczyt ze skanu · XII 2026
 
 106. [Deutsche Tageszeitung (Berlin), 22 II 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10) · DE  
    s. 10: Kuhse sprzedaje trzy konie. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 107. [Berliner Abendpost, 9 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QHWC2N3HE67FJJ5N5HF4F5KCO7Z7XPOC?issuepage=4) · DE  
-   s. 4: pani Kuhse szuka gospodyni — Tekst rozpoznany maszynowo · XII 2026
+   s. 4: pani Kuhse szuka gospodyni — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
