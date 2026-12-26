@@ -208,9 +208,11 @@ Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po 
 
 ### Jedyna córka
 
+W styczniu 1902 roku w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/) założono spółdzielczą gorzelnię. Do jej zarządu wszedł Paul Finck z Rittersbergu. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27)
+
 W 1907 roku Paul Finck z Rittersbergu wszedł do spółki, która miała w Człuchowie ubijać bydło i sprzedawać mięso. Wspólników było jedenastu. Większość miała majątki w okolicy, ale był wśród nich też handlarz bydła z [Debrzna](https://adamzorib.github.io/debrzno/). [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38)
 
-Wiosną 1911 roku Paul i Charlotte Finckowie ogłosili w gazecie zaręczyny jedynej córki, Erny. Narzeczony, Ernst Judel, pracował w sądzie w Człuchowie. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) W lutym 1913 roku gospodyni do Rittersbergu szukała już Marie Kuhse. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) Pasuje to do wykazu właścicieli, w którym Paul Finck jest do 1912 roku. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+Wiosną 1911 roku Paul i Charlotte Finckowie ogłosili w gazecie zaręczyny jedynej córki, Erny. Narzeczony, Ernst Judel, pracował w sądzie w Człuchowie. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) W lutym 1913 roku gospodyni do Rittersbergu szukała już Marie Kuhse. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) W marcu w zarządzie gorzelni zamiast Fincka był Kuhse, nowy właściciel Rittersbergu. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Pasuje to do wykazu właścicieli, w którym Paul Finck jest do 1912 roku. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
 
 ![Zaręczyny Erny Finck](assets/u_erna1911.webp)
 
@@ -383,6 +385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 1900** — Finck sprzedaje byki rasy holenderskiej. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
 
 **6 XI 1900** — Zalesie na sprzedaż. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
+
+**24 I 1902** — Statut gorzelni w Gwieździnie. Finck jest w zarządzie. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27)
 
 **XI 1906** — Pożar stajni i stodoły. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
 
@@ -918,6 +922,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Berliner Abendpost, 9 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QHWC2N3HE67FJJ5N5HF4F5KCO7Z7XPOC?issuepage=4) · DE  
    s. 4: pani Kuhse szuka gospodyni — Odczyt ze skanu · XII 2026
+
+108. [Deutscher Reichsanzeiger, 17 V 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27) · DE  
+   S. 27: statut i zarząd spółdzielczej gorzelni w Gwieździnie. — Odczyt ze skanu · XII 2026
+
+109. [Deutscher Reichsanzeiger, 17 III 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) · DE  
+   S. 40: nowy zarząd tej gorzelni, wpis z 5 marca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
