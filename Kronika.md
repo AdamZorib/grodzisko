@@ -202,6 +202,14 @@ Joachim Friedrich von Livonius na liście niemieckich pilotów. Miejsce urodzeni
 
 Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako porucznik pułku grenadierów. Miał 27 lat. Dwa lata później w Karpatach poległ jego młodszy brat Hans-Henning. [82](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) Czy Joachim latał na wojnie, źródła nie mówią.
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 19 wpisów z miejscem Rittersberg w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Riffersberg. To 13 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 3 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [89](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Pięć gospodarstw, dwa majątki i mały dzwon
 
 ### Czyja była ziemia?
@@ -323,6 +331,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 XII 1910** — Spis: 107 mieszkańców Grodziska. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 **17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+
+**1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
 **17 X 1928** — Zalesie i Gockowo w jednej gminie. [59](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -562,7 +572,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Grodzisko. S. 186: wieś i folwark, 15 dymów, kościół luterański, filia Olszanowa. Zalesie: S. 185: wieś i 2 folwarki, 16 dymów, różni szlacheccy właściciele. — Odczyt ze skanu · XII 2026
 
 16. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, ark. XIV, Berlin 1806](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802: Rittersberg, Richenwalde, Hütten, „Hütte zu Richenwalde”; Garska brak. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802: Rittersberg, Richenwalde, Hütten, „Hütte zu Richenwalde”; Garska brak. Egzemplarz ze zbioru Davida Rumseya. — Odczyt ze skanu · XII 2026
 
 17. [Amts-Blatt der Regierung zu Marienwerder 1829, dodatek ogłoszeniowy](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=537) · DE  
    Garsk. S. 215: dzierżawa małego polowania na polach „Kolonie Gerzberg”, Klein Lutau, 5 VII 1829. Najstarsza znana wzmianka o kolonii. — Odczyt ze skanu · XII 2026
@@ -616,7 +626,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Grodzisko. Oskar Julius v. Livonius, ur. w Czarnem w 1835 r., „vormals auf […] Rittersberg”; syn Joachim Friedrich ur. w Rittersbergu 2 I 1887. — Tekst rozpoznany maszynowo · XII 2026
 
 34. [Berliner Börsen-Courier, dodatek do nr 143, 19 III 1890](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) · DE  
-   Grodzisko. Sprawozdanie National-Hypotheken-Credit-Gesellschaft ze Szczecina, właściciela Rittersbergu: 485 ha, taksa 132 922 marki, rozmowy o sprzedaży bez skutku. — Odczyt ze skanu · XII 2026
+   Grodzisko. Sprawozdanie National-Hypotheken-Credit-Gesellschaft ze Szczecina, właściciela Rittersbergu: 485 ha, taksa 132 922 marki, rozmowy o sprzedaży bez skutku. — Odczyt ze skanu · XII 2026
 
 35. [A. Harnoch, Chronik und Statistik der evangelischen Kirchen in den Provinzen Ost- und Westpreussen, 1890](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) · DE  
    Grodzisko. S. 495–496: kościół z 1846 roku, „Holzfachwerksbau ohne Thurm”, dzwonek w osobnej dzwonnicy, „Inneres armselig”. — Tekst rozpoznany maszynowo · XII 2026
@@ -780,6 +790,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 88. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
    Proces o oswojone prosię małżonków Steinke z Rittersberger Hütte. — Odczyt ze skanu · XII 2026
 
+89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 19 wpisów z miejscem Rittersberg, Kreis Schlochau, 13 różnych nazwisk z imieniem, 3 ze słowem „tot”. Także z przekręconą nazwą, na przykład Riffersberg. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. To, że „Grodzisko” z 1521 roku leżało przy młynie w Krępsku, jest naszym wnioskiem z mapy. Tak samo to, że właścicielką była Izabela Czartoryska z Puław. Dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat 1934–1935, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. To, że „Grodzisko” z 1521 roku leżało przy młynie w Krępsku, jest naszym wnioskiem z mapy. Tak samo to, że właścicielką była Izabela Czartoryska z Puław. Dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat 1934–1935, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
