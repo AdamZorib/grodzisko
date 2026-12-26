@@ -258,7 +258,7 @@ Po polsku: trzy szlachetne konie. Kuhse z Rittersbergu sprzedaje konie z ogona
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 19 wpisów z miejscem Rittersberg w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Riffersberg. To 13 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 3 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [92](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [92](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [92](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [92](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
