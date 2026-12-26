@@ -206,7 +206,7 @@ Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako por
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 19 wpisów z miejscem Rittersberg w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Riffersberg. To 13 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 3 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [89](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -791,7 +791,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Proces o oswojone prosię małżonków Steinke z Rittersberger Hütte. — Odczyt ze skanu · XII 2026
 
 89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks pruskich list strat: 19 wpisów z miejscem Rittersberg, Kreis Schlochau, 13 różnych nazwisk z imieniem, 3 ze słowem „tot”. Także z przekręconą nazwą, na przykład Riffersberg. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 19 wpisów z miejscem Rittersberg, Kreis Schlochau, 13 różnych nazwisk z imieniem, 3 ze słowem „tot”. Także z przekręconą nazwą, na przykład Riffersberg. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
