@@ -194,10 +194,6 @@ Z Zalesia mamy jeszcze dwa drobne zapisy. Jesienią 1843 roku stelmach Ziemann
 
 Numer 131 to Zalesie, 132 Grodzisko: 107 mieszkańców. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-### Listopad 1906
-
-Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po żniwach. Zginęły 32 świnie. Konie i bydło udało się wyprowadzić. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
-
 ### Wzgórza, które zrobił lód
 
 Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzgórz od Garska przez Grodzisko po Łożę. Usypał je lądolód, który przez jakiś czas stał tu w miejscu i topniał. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up) Najwyższe ma prawie 223 metry. Wyższego nie ma w całym powiecie człuchowskim. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
@@ -205,6 +201,10 @@ Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzg
 ![Pole głazów](assets/glazy1900.webp)
 
 Kamienie zostawione przez lądolód między Olszanowem a Zalesiem. Fot. Günther Maas. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
+
+### Listopad 1906
+
+Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po żniwach. Zginęły 32 świnie. Konie i bydło udało się wyprowadzić. [47](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
 
 ### Jedyna córka
 
@@ -310,13 +310,13 @@ W lipcu 2007 roku do Zalesia nie dojeżdżał żaden autobus, bo były wakacje
 
 Radnego wybrano w wyborach uzupełniających. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Mieszkańcy Zalesia mieli wtedy po raz pierwszy głosować w [Breńsku](https://adamzorib.github.io/brensk/). Wcześniej musieli jechać do Rzeczenicy. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
-### Kamienie i błoto
-
-Lądolód zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
-
 ### „Świnie ocalały”
 
 W lutym 2005 roku w Zalesiu paliła się wielka chlewnia. Strażacy walczyli z ogniem kilkanaście godzin. „Świnie ocalały”, napisała gazeta. Chlewnia była jeszcze pusta. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Pięć lat później wieś miała nowe boisko. Zrobiono je na ugorze. Trzeba było przywieźć ponad sto wywrotek ziemi. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+
+### Kamienie i błoto
+
+Lądolód zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ### Dziś
 
