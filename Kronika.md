@@ -16,7 +16,7 @@ Urzędowy wykaz zabytków. W Grodzisku „osada otwarta”, w Krępsku „grod
 
 ### Siedem kopców przed bukowym lasem
 
-Friedrich Wilhelm Kasiski urodził się w [Człuchowie](https://adamzorib.github.io/czluchow/) i był majorem piechoty. W 1863 roku wydał książkę o łamaniu szyfrów. Jego metody uczą do dziś. [76](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) Na starość szukał innych tajemnic. Rozkopał między innymi kurhany przy drodze z Zalesia do Grodziska. Kopców było siedem. Największy, obstawiony kamieniami, okazał się prawie pusty. W drugim leżały dwie dobrze zachowane czaszki, a przy jednej kawałek pierścionka z brązu. [3](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=79)
+Friedrich Wilhelm Kasiski urodził się w [Człuchowie](https://adamzorib.github.io/czluchow/) i był majorem piechoty. W 1863 roku wydał książkę o łamaniu szyfrów. Jego metody uczą do dziś. [77](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) Na starość szukał innych tajemnic. Rozkopał między innymi kurhany przy drodze z Zalesia do Grodziska. Kopców było siedem. Największy, obstawiony kamieniami, okazał się prawie pusty. W drugim leżały dwie dobrze zachowane czaszki, a przy jednej kawałek pierścionka z brązu. [3](https://www.digitale-sammlungen.de/de/view/bsb11551843?page=79)
 
 ![Groby na wzgórzu](assets/kurhany1881.webp)
 
@@ -44,7 +44,7 @@ Trzeci wiersz: „cum pratis circa Grodzisko et alio circa limites Garsk”. Dru
 
 Z Garskiem sprawa jest prosta, bo leży tuż obok. Nazwa jest więc o trzysta lat starsza od niemieckiej kolonii, która później tam powstała. Językoznawca Zenon Lica łączy ją z dawnym słowem oznaczającym wypalanie. [6](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article)
 
-Z Grodziskiem jest trudniej. Lica uznaje, że chodzi o dzisiejszą wieś. [6](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) My mamy wątpliwość. Dzisiejsze Grodzisko leży prawie pięć kilometrów od młyna. Za to niedaleko niego, na półwyspie i na przesmyku między jeziorami, są dwa stare wały. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) Gazeta z 1971 roku też pisała o wałach za Garskiem, że to „prawdopodobnie pozostałości po grodzisku”. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Łąki młynarza były pewnie przy jednym z nich. Jeśli mamy rację, wieś dostała po wojnie nazwę, która dawniej oznaczała inne miejsce.
+Z Grodziskiem jest trudniej. Lica uznaje, że chodzi o dzisiejszą wieś. [6](https://repozytorium.bg.ug.edu.pl/docstore/download/UOG007181f64fd04c5892ed92dd8c370f29/Lica_Zenon_Nazwy_miejscowosci_w_gminie_2023.pdf?entityId=UOG3a2e71d1644d4de69955459c7e4a5ef9&entityType=article) My mamy wątpliwość. Dzisiejsze Grodzisko leży prawie pięć kilometrów od młyna. Za to niedaleko niego, na półwyspie i na przesmyku między jeziorami, są dwa stare wały. [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) Gazeta z 1971 roku też pisała o wałach za Garskiem, że to „prawdopodobnie pozostałości po grodzisku”. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) Łąki młynarza były pewnie przy jednym z nich. Jeśli mamy rację, wieś dostała po wojnie nazwę, która dawniej oznaczała inne miejsce.
 
 ![Garsk i półwysep z wałem](assets/garsk1935.webp)
 
@@ -66,7 +66,7 @@ W 1653 roku stała w Zalesiu drewniana kaplica, którą protestanci musieli o
 
 W 1772 roku Prusy zajęły Pomorze. Właścicielka Grodziska mieszkała w Warszawie i nazywała się Izabela Czartoryska z domu Flemming. [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/138) [14](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=31) Wszystko wskazuje na to, że to ta sama księżna, która później założyła w Puławach pierwsze polskie muzeum. Czy kiedykolwiek widziała te wzgórza, nie wiemy.
 
-Dla Prusaków był to majątek obcego księcia. Urzędnik zapisał w 1773 roku: ośmiu zagrodników, dwóch krawców, dobra zniszczone. Przy pytaniu o wyznanie wpisał jedno słowo: „katolickie”. Czy chodziło mu o właściciela, czy o wieś, nie wyjaśnił. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) W pruskim wykazie z 1776 roku zapisano, że książę Adam Czartoryski podarował wieś hrabiemu Flemmingowi. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) Hrabia długo się prezentem nie cieszył. Potem byli jeszcze Joseph von Pruszak i Aemilius Hencke. Od 1775 do 1777 roku majątek miał czterech właścicieli. [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/138)
+Dla Prusaków był to majątek obcego księcia. Urzędnik zapisał w 1773 roku: ośmiu zagrodników, dwóch krawców, dobra zniszczone. Przy pytaniu o wyznanie wpisał jedno słowo: „katolickie”. Czy chodziło mu o właściciela, czy o wieś, nie wyjaśnił. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) W pruskim wykazie z 1776 roku zapisano, że książę Adam Czartoryski podarował wieś hrabiemu Flemmingowi. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) Hrabia długo się prezentem nie cieszył. Potem byli jeszcze Joseph von Pruszak i Aemilius Hencke. Od 1775 do 1777 roku majątek miał czterech właścicieli. [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/138)
 
 ![Prezent księcia](assets/wlasciciele1777.webp)
 
@@ -86,7 +86,7 @@ Mapa Schroettera. W lesie na południe od wsi trzy razy pojawia się słowo Hü
 
 ### Lekarz w Elblągu
 
-Carl David Hencke był synem właściciela majątku Rittersberg, najpewniej Grodziska. Urodził się w marcu 1785 roku. Gdy miał dwanaście lat, poszedł do gimnazjum w Szczecinku. Na Wielkanoc 1802 roku pojechał do Berlina, do szkoły dla lekarzy wojskowych. Umarł w 1822 roku jako lekarz powiatowy w Elblągu. [80](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48)
+Carl David Hencke był synem właściciela majątku Rittersberg, najpewniej Grodziska. Urodził się w marcu 1785 roku. Gdy miał dwanaście lat, poszedł do gimnazjum w Szczecinku. Na Wielkanoc 1802 roku pojechał do Berlina, do szkoły dla lekarzy wojskowych. Umarł w 1822 roku jako lekarz powiatowy w Elblągu. [81](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48)
 
 ### Chłopak na drodze
 
@@ -100,9 +100,9 @@ Ogłoszenie z rysopisem nieznajomego spod Rittersbergu. [18](https://www.digita
 
 ### Trzysta owiec za dużo
 
-W 1817 roku majątek miał najpewniej Jakob Nadal. W sierpniu urodziła mu się w Rittersbergu córka Mathilde. Wyszła za aptekarza z Sępólna i miała z nim dwanaścioro dzieci. Trzy córki zostały dentystkami. Mathilde zmarła w Berlinie, mając osiemdziesiąt lat. [84](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up)
+W 1817 roku majątek miał najpewniej Jakob Nadal. W sierpniu urodziła mu się w Rittersbergu córka Mathilde. Wyszła za aptekarza z Sępólna i miała z nim dwanaścioro dzieci. Trzy córki zostały dentystkami. Mathilde zmarła w Berlinie, mając osiemdziesiąt lat. [85](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up)
 
-Najbardziej znana była Elvira Castner. Skończyła studia w Baltimore, w Ameryce, i leczyła zęby w Berlinie. W 1894 roku otworzyła szkołę ogrodniczą dla kobiet. O roślinach uczyła ją w dzieciństwie matka, która sama zajmowała się ogrodem. [87](https://de.wikipedia.org/wiki/Elvira_Castner)
+Najbardziej znana była Elvira Castner. Skończyła studia w Baltimore, w Ameryce, i leczyła zęby w Berlinie. W 1894 roku otworzyła szkołę ogrodniczą dla kobiet. O roślinach uczyła ją w dzieciństwie matka, która sama zajmowała się ogrodem. [88](https://de.wikipedia.org/wiki/Elvira_Castner)
 
 Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Köhne. W latach czterdziestych król dał mu szlachectwo. Zawdzięczał je teściowi, porucznikowi von Wrancke-Deminskiemu, który go usynowił. [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) W czerwcu 1844 roku nowy pan von Wrancke-Deminski ogłosił, że sprzeda trzysta owiec matek i jagniąt, bo ma ich za dużo. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
@@ -112,15 +112,15 @@ Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Kö
 
 W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a mały dzwon wisiał obok, w osobnej dzwonnicy. Pastor, który opisywał kościoły w całej prowincji, zanotował: „wnętrze ubogie”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Należeli do niego ewangelicy aż z Gwieździna. [21](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=278) W 1853 roku wyszła tu za mąż córka właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
 
-W czerwcu 1860 roku gazeta podała, że książę regent mianował Köhnego von Wrancke-Deminskiego honorowym rycerzem zakonu joannitów. Do tego zakonu należała ewangelicka szlachta. Gazeta nazwała Köhnego też dyrektorem ziemstwa, czyli banku właścicieli ziemskich. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
+W czerwcu 1860 roku gazeta podała, że książę regent mianował Köhnego von Wrancke-Deminskiego honorowym rycerzem zakonu joannitów. Do tego zakonu należała ewangelicka szlachta. Gazeta nazwała Köhnego też dyrektorem ziemstwa, czyli banku właścicieli ziemskich. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
 
 ### Ser na poziomie
 
-W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napisał, że jest coraz lepszy, ale zmienia się to powoli. Sera z Żuław raczej nie wyprze. Z delikatniejszymi serami z Pomorza mógłby wygrać, gdyby był tak dobry jak ten, który już się robi „w powiecie człuchowskim (w Rittersbergu)”. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napisał, że jest coraz lepszy, ale zmienia się to powoli. Sera z Żuław raczej nie wyprze. Z delikatniejszymi serami z Pomorza mógłby wygrać, gdyby był tak dobry jak ten, który już się robi „w powiecie człuchowskim (w Rittersbergu)”. [84](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
 ![Ser z Rittersbergu](assets/ser-1846.webp)
 
-Opis sąsiedniego powiatu chojnickiego chwali ser „w Rittersbergu”, dzisiejszym Grodzisku. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+Opis sąsiedniego powiatu chojnickiego chwali ser „w Rittersbergu”, dzisiejszym Grodzisku. [84](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
 To jedyna pochwała tutejszego wyrobu, jaką znamy. Majątek miał wtedy von Wrancke-Deminski, ten od trzystu owiec. Czy był to ser owczy, czy krowi, autor nie napisał.
 
@@ -138,19 +138,19 @@ Kilkanaście lat później mieszkał w Garsku Carl Friedrich Siewert, tkacz ada
 
 ### Woźnica idzie do sądu
 
-Woźnica August Hinkelmann z Rittersbergu chciał się ożenić z Charlotte Krüger, córką robotnika z [Przechlewa](https://adamzorib.github.io/przechlewo/). W czerwcu 1863 roku zawarli w sądzie w Człuchowie umowę. Nie będą mieli wspólnego majątku. To, co Charlotte wniesie do małżeństwa, zostanie jej. Zgodził się na to jej ojciec. [85](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) Ile miała, ogłoszenie nie mówi.
+Woźnica August Hinkelmann z Rittersbergu chciał się ożenić z Charlotte Krüger, córką robotnika z [Przechlewa](https://adamzorib.github.io/przechlewo/). W czerwcu 1863 roku zawarli w sądzie w Człuchowie umowę. Nie będą mieli wspólnego majątku. To, co Charlotte wniesie do małżeństwa, zostanie jej. Zgodził się na to jej ojciec. [86](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) Ile miała, ogłoszenie nie mówi.
 
 ## 1871–1918 · Majątek, który trudno było sprzedać
 
 ### Bankierzy na pagórkach
 
-W 1874 roku mieszkał tu von Gostkowski, zastępca urzędnika stanu cywilnego. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1885 roku Rittersberg kupił Oskar Julius von Livonius, urodzony w Czarnem. Zapłacił 126 tysięcy marek. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Już pod koniec 1888 roku majątek należał do spółdzielczego towarzystwa hipotecznego ze Szczecina, czyli banku pożyczającego pod zastaw ziemi. Bank wolałby pieniądze. Wyceniono mu te 485 hektarów na prawie 133 tysiące marek. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) W marcu 1890 roku berlińska gazeta podała, że rozmowy o sprzedaży „dotąd nie doprowadziły do umowy”. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
+W 1874 roku mieszkał tu von Gostkowski, zastępca urzędnika stanu cywilnego. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1885 roku Rittersberg kupił Oskar Julius von Livonius, urodzony w Czarnem. Zapłacił 126 tysięcy marek. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Już pod koniec 1888 roku majątek należał do spółdzielczego towarzystwa hipotecznego ze Szczecina, czyli banku pożyczającego pod zastaw ziemi. Bank wolałby pieniądze. Wyceniono mu te 485 hektarów na prawie 133 tysiące marek. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) W marcu 1890 roku berlińska gazeta podała, że rozmowy o sprzedaży „dotąd nie doprowadziły do umowy”. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
 
 ![Kłopot w sprawozdaniu](assets/bank1890.webp)
 
 Berlińska gazeta podaje, że rozmowy o sprzedaży Rittersbergu nic nie dały. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
 
-Kupiec się w końcu znalazł. Od 1891 do 1912 roku gospodarował tu Paul Finck. [36](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=310) Zajmowały go konie. W 1895 roku dostał 25 marek nagrody za klacz, a trzy lata później publicznie prosił o cięższe ogiery. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231) W październiku 1900 roku sprzedawał też byki czystej rasy holenderskiej, gotowe do rozpłodu. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) Był też naczelnikiem okręgu w [Łoży](https://adamzorib.github.io/loza/). [37](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=200)
+Kupiec się w końcu znalazł. Od 1891 do 1912 roku gospodarował tu Paul Finck. [36](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=310) Zajmowały go konie. W 1895 roku dostał 25 marek nagrody za klacz, a trzy lata później publicznie prosił o cięższe ogiery. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231) W październiku 1900 roku sprzedawał też byki czystej rasy holenderskiej, gotowe do rozpłodu. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) Był też naczelnikiem okręgu w [Łoży](https://adamzorib.github.io/loza/). [37](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=200)
 
 ![Cztery osady wśród pagórków](assets/mapa1874.webp)
 
@@ -158,15 +158,15 @@ Mapa sztabowa: Rittersberg, Hütten, Gertzberg i Richenwalde z cegielnią. [31
 
 ### Pastor z Rzeczenicy
 
-Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [86](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [87](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
 ### Posada dla siostry
 
-W grudniu 1896 roku Marie Topel z Grodziska dała ogłoszenie do gazety. Jej siostra od roku uczyła się na jakimś majątku. Nauka kończyła się 1 stycznia. Marie szukała dla niej stosownej posady. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) Kim była Marie i jak miała na imię siostra, nie wiemy.
+W grudniu 1896 roku Marie Topel z Grodziska dała ogłoszenie do gazety. Jej siostra od roku uczyła się na jakimś majątku. Nauka kończyła się 1 stycznia. Marie szukała dla niej stosownej posady. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) Kim była Marie i jak miała na imię siostra, nie wiemy.
 
 ![„Marie Topel, Rittersberg”](assets/u_topel1896.webp)
 
-Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
+Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
 
 ### Armaty między wsiami
 
@@ -174,13 +174,13 @@ Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [91](https
 
 ### Prosię, które chodziło za panią
 
-W Rittersberger Hütte, najpewniej jednej z osad wokół Grodziska, mieszkali robotnicy Steinke. Mieli prosię, które jadło z ręki i chodziło za swoją panią. 9 czerwca 1898 roku zniknęło. Nazajutrz sprzedało je na targu w Człuchowie dwóch braci z Olszanowa. Przed sądem mówili, że kupili sześć prosiąt od Fincka z Grodziska i to jest jedno z nich. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+W Rittersberger Hütte, najpewniej jednej z osad wokół Grodziska, mieszkali robotnicy Steinke. Mieli prosię, które jadło z ręki i chodziło za swoją panią. 9 czerwca 1898 roku zniknęło. Nazajutrz sprzedało je na targu w Człuchowie dwóch braci z Olszanowa. Przed sądem mówili, że kupili sześć prosiąt od Fincka z Grodziska i to jest jedno z nich. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
 Sąd im nie uwierzył. Dostali po trzy tygodnie więzienia. Resztę tej historii opowiada [kronika Krępska](https://adamzorib.github.io/krepsk/#prosie1898), bo stamtąd była kobieta, która prosię kupiła.
 
 ### Sto osób i trochę
 
-Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał 58, potem 66. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
+Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [79](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał 58, potem 66. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ### Sukno i żurawie
 
@@ -196,7 +196,7 @@ Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po 
 
 ### Wzgórza, które zrobił lód
 
-Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzgórz od Garska przez Grodzisko po Łożę. Usypał je lądolód, który przez jakiś czas stał tu w miejscu i topniał. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up) Najwyższe ma prawie 223 metry. Wyższego nie ma w całym powiecie człuchowskim. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzgórz od Garska przez Grodzisko po Łożę. Usypał je lądolód, który przez jakiś czas stał tu w miejscu i topniał. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up) Najwyższe ma prawie 223 metry. Wyższego nie ma w całym powiecie człuchowskim. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ![Pole głazów](assets/glazy1900.webp)
 
@@ -204,25 +204,25 @@ Kamienie zostawione przez lądolód między Olszanowem a Zalesiem. Fot. Günthe
 
 ### Licencja numer 379
 
-Oskar von Livonius miał Rittersberg najwyżej cztery lata. W tym czasie, w 1887 roku, urodził mu się tu syn Joachim Friedrich. [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Chłopiec został oficerem i nauczył się latać. 17 kwietnia 1913 roku na lotnisku w Halberstadt dostał licencję pilota numer 379. Egzamin zdał na dwupłatowcu marki Bristol. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+Oskar von Livonius miał Rittersberg najwyżej cztery lata. W tym czasie, w 1887 roku, urodził mu się tu syn Joachim Friedrich. [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Chłopiec został oficerem i nauczył się latać. 17 kwietnia 1913 roku na lotnisku w Halberstadt dostał licencję pilota numer 379. Egzamin zdał na dwupłatowcu marki Bristol. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 ![Licencja numer 379](assets/lotnik-1913.webp)
 
-Joachim Friedrich von Livonius na liście niemieckich pilotów. Miejsce urodzenia: „Rittersberg (Westpr.)”. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+Joachim Friedrich von Livonius na liście niemieckich pilotów. Miejsce urodzenia: „Rittersberg (Westpr.)”. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
-Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako porucznik pułku grenadierów. Miał 27 lat. Dwa lata później w Karpatach poległ jego młodszy brat Hans-Henning. [82](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) Czy Joachim latał na wojnie, źródła nie mówią.
+Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako porucznik pułku grenadierów. Miał 27 lat. Dwa lata później w Karpatach poległ jego młodszy brat Hans-Henning. [83](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) Czy Joachim latał na wojnie, źródła nie mówią.
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 19 wpisów z miejscem Rittersberg w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Riffersberg. To 13 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 3 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 19 wpisów z miejscem Rittersberg w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Riffersberg. To 13 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 3 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [90](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [90](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [89](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [90](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ### Pryszczyca
 
-Na początku lutego 1917 roku gazeta podała, że w Grodzisku i w [Olszanowie](https://adamzorib.github.io/olszanowo/) stwierdzono pryszczycę. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
+Na początku lutego 1917 roku gazeta podała, że w Grodzisku i w [Olszanowie](https://adamzorib.github.io/olszanowo/) stwierdzono pryszczycę. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
 
 ## 1918–1945 · Pięć gospodarstw, dwa majątki i mały dzwon
 
@@ -256,35 +256,49 @@ We wrześniu 1947 roku było w Grodzisku dziewięć rodzin. Siedem było polsk
 
 Wiosną 1947 roku Rittersberg był już urzędowo Grodziskiem. [61](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Hütten nazwano Rudami. Garsk zapisano najpierw jako Góry Elżanowskie. [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) Pod koniec 1949 roku wybrano nazwę Garsk. [64](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) Tę samą, którą zapisał pisarz starosty w 1521 roku.
 
+W 1954 roku Grodzisko trafiło do gromady, czyli małej gminy, w Rzeczenicy. Zalesie trafiło do gromady w [Wyczechach](https://adamzorib.github.io/wyczechy/). Na przełomie 1971 i 1972 roku Zalesie też przeszło do Rzeczenicy. [65](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+
 ![Nowe nazwy](assets/gromady1948.webp)
 
 Gromada Grodzisko i majątek Rudy, dawne Hütten, w dzienniku wojewódzkim. [63](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
 ### Wielki głaz
 
-W lesie 800 metrów na północ od Grodziska leży głaz, który ma 14 metrów w obwodzie i dwa metry wysokości. Od 1971 roku jest pomnikiem przyrody. [68](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Zaznaczono go już na niemieckiej mapie. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [68](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Przywlókł go tu lądolód.
+W lesie 800 metrów na północ od Grodziska leży głaz, który ma 14 metrów w obwodzie i dwa metry wysokości. Od 1971 roku jest pomnikiem przyrody. [69](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Zaznaczono go już na niemieckiej mapie. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [69](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Przywlókł go tu lądolód.
 
 ### Strzechy i wały
 
-W czerwcu 1971 roku gazeta zachęcała do wycieczki wokół jezior. O Garsku pisała: „W niej chaty stare, drewniane, często kryte strzechą. Za wsią wały ziemne”. Drogę powrotną do Gwieździna, wysokim brzegiem jeziora, nazwała przepiękną. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W czerwcu 1971 roku gazeta zachęcała do wycieczki wokół jezior. O Garsku pisała: „W niej chaty stare, drewniane, często kryte strzechą. Za wsią wały ziemne”. Drogę powrotną do Gwieździna, wysokim brzegiem jeziora, nazwała przepiękną. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-Na roli było gorzej. W 1967 roku zespół z Grodziska wykreślono z konkursu na zadbane łąki. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W 1970 roku ze 143 hektarów pól tylko 27 uprawiali rolnicy indywidualni, a większość ziemi była słaba. [65](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kto gospodarował na reszcie, tabela nie mówi.
+Na roli było gorzej. W 1967 roku zespół z Grodziska wykreślono z konkursu na zadbane łąki. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W 1970 roku ze 143 hektarów pól tylko 27 uprawiali rolnicy indywidualni, a większość ziemi była słaba. [66](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kto gospodarował na reszcie, tabela nie mówi.
+
+### Woda dla Garska
+
+Jesienią 2001 roku gmina Rzeczenica zapowiadała wodociąg do Garska. Miał kosztować 180 tysięcy złotych. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) We wrześniu 2002 roku gazeta pisała, że woda już tam jest. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) Potem budowano kanalizację dla Garska, Zalesia i trzech sąsiednich wsi, z dopłatą Unii Europejskiej. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Więcej w kronice [Olszanowa](https://adamzorib.github.io/olszanowo/).
 
 ### Byk i dzik
 
-Jesienią 2006 roku myśliwy polował po ciemku pod Garskiem. Chciał trafić dzika, trafił byka. „A gdyby w tym miejscu stał człowiek?” pytała właścicielka. Policja tłumaczyła, że myśliwy miał około siedemdziesięciu lat, ale i tak powinien był się upewnić, do czego strzela. Gazeta zapytała w tytule: „Torreador z «Dzika»?”, bo tak nazywało się koło łowieckie. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642)
+Jesienią 2006 roku myśliwy polował po ciemku pod Garskiem. Chciał trafić dzika, trafił byka. „A gdyby w tym miejscu stał człowiek?” pytała właścicielka. Policja tłumaczyła, że myśliwy miał około siedemdziesięciu lat, ale i tak powinien był się upewnić, do czego strzela. Gazeta zapytała w tytule: „Torreador z «Dzika»?”, bo tak nazywało się koło łowieckie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642)
+
+### Cztery kilometry od autobusu
+
+W lutym 1989 roku pracownica biblioteki w Rzeczenicy mówiła, że punkty z książkami są w całej gminie, „wszędzie z wyjątkiem Zalesia”. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
+
+W lipcu 2007 roku do Zalesia nie dojeżdżał żaden autobus, bo były wakacje. W roku szkolnym przyjeżdżał przynajmniej szkolny. Mówił o tym nowy radny, który sam mieszkał w Zalesiu. Autobus ze Świdwina jechał przez Breńsk. Radny chciał, żeby latem zbaczał z drogi cztery kilometry i zabierał ludzi z Zalesia i Gockowa. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Czy się udało, nie wiemy.
+
+Radnego wybrano w wyborach uzupełniających. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Mieszkańcy Zalesia mieli wtedy po raz pierwszy głosować w [Breńsku](https://adamzorib.github.io/brensk/). Wcześniej musieli jechać do Rzeczenicy. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
 ### Kamienie i błoto
 
-Lądolód zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+Lądolód zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ### „Świnie ocalały”
 
-W lutym 2005 roku w Zalesiu paliła się wielka chlewnia. Strażacy walczyli z ogniem kilkanaście godzin. „Świnie ocalały”, napisała gazeta. Chlewnia była jeszcze pusta. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Pięć lat później wieś miała nowe boisko. Zrobiono je na ugorze. Trzeba było przywieźć ponad sto wywrotek ziemi. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+W lutym 2005 roku w Zalesiu paliła się wielka chlewnia. Strażacy walczyli z ogniem kilkanaście godzin. „Świnie ocalały”, napisała gazeta. Chlewnia była jeszcze pusta. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Pięć lat później wieś miała nowe boisko. Zrobiono je na ugorze. Trzeba było przywieźć ponad sto wywrotek ziemi. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
 
 ### Dziś
 
-Obie osady należą do sołectwa [Olszanowo](https://adamzorib.github.io/olszanowo/). [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) Na koniec 2025 roku w Garsku mieszkały 24 osoby, w Grodzisku 13. [75](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) W 1992 roku na cmentarzu w Grodzisku rosły konwalie i barwinek, ale nagrobki były już usunięte. Najstarszy, o którym wiadomo, miał datę 1873. Zostało sto dwadzieścia metrów fundamentów muru. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+Obie osady należą do sołectwa [Olszanowo](https://adamzorib.github.io/olszanowo/). [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) Na koniec 2025 roku w Garsku mieszkały 24 osoby, w Grodzisku 13. [76](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) W 1992 roku na cmentarzu w Grodzisku rosły konwalie i barwinek, ale nagrobki były już usunięte. Najstarszy, o którym wiadomo, miał datę 1873. Zostało sto dwadzieścia metrów fundamentów muru. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
 
 ## Kalendarium
 
@@ -316,15 +330,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1846** — Nowy kościół. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
-**1846** — Druk chwali ser z Rittersbergu. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
+**1846** — Druk chwali ser z Rittersbergu. [84](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
 **6 IX 1847** — Licytacja zagrody Böhma. [25](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472)
 
 **24 V 1853** — Ślub córki właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
 
-**VI 1860** — Gazeta: właściciel zostaje honorowym rycerzem zakonu joannitów. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
+**VI 1860** — Gazeta: właściciel zostaje honorowym rycerzem zakonu joannitów. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
 
-**19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [85](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
+**19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [86](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
 
 **1866** — Tkacz Siewert zostaje rozjemcą. [28](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=110)
 
@@ -336,13 +350,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
-**XII 1896** — Marie Topel szuka posady dla siostry. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
+**XII 1896** — Marie Topel szuka posady dla siostry. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
 
 **19 VII 1897** — Ostre strzelanie w okolicy. [41](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
 
-**9 VI 1898** — Znika oswojone prosię państwa Steinke. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+**9 VI 1898** — Znika oswojone prosię państwa Steinke. [89](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
-**X 1900** — Finck sprzedaje byki rasy holenderskiej. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
+**X 1900** — Finck sprzedaje byki rasy holenderskiej. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
 
 **6 XI 1900** — Zalesie na sprzedaż. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
 
@@ -350,11 +364,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 107 mieszkańców Grodziska. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-**17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+**17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
-**1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [90](https://doi.org/10.5281/zenodo.18330751)
 
-**II 1917** — Gazeta podaje, że w Grodzisku jest pryszczyca. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
+**II 1917** — Gazeta podaje, że w Grodzisku jest pryszczyca. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
 
 **17 X 1928** — Zalesie i Gockowo w jednej gminie. [59](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -366,15 +380,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **15 XII 1949** — Urzędowa nazwa Garsk. [64](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12)
 
+**1954** — Grodzisko w gromadzie Rzeczenica, Zalesie w gromadzie Wyczechy. [65](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb)
+
 **4 III 1966** — Osada w Grodzisku w rejestrze zabytków. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
-**1971** — Głaz zostaje pomnikiem przyrody. [68](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
+**1971** — Głaz zostaje pomnikiem przyrody. [69](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
 
-**18 II 2005** — Gazeta o pożarze pustej chlewni w Zalesiu. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770)
+**II 1989** — Punkty z książkami są w gminie wszędzie poza Zalesiem. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
-**XI 2006** — Gazeta pisze o byku z Garska. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642)
+**IX 2002** — Gazeta pisze, że wodociąg dotarł do Garska. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
-**1 II 2008** — Spór o drogę. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492)
+**18 II 2005** — Gazeta o pożarze pustej chlewni w Zalesiu. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770)
+
+**XI 2006** — Gazeta pisze o byku z Garska. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642)
+
+**VII 2007** — W wakacje do Zalesia nie jedzie żaden autobus. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
+
+**1 II 2008** — Spór o drogę. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492)
 
 ## Liczby, nazwy, osoby
 
@@ -384,19 +406,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1818 | 88 | 11 dymów. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
+| 1818 | 88 | 11 dymów. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
 | przed 1867 | 85 | 9 domów. Druk z 1868 roku. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/2up) |
-| 1867 | 130 | W Garsku 94 osoby, w Zalesiu 121. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
-| 1871 | 102 | 10 domów. W samym Grodzisku 80 osób, w folwarku Hütten 22. W Garsku 76 osób, w Zalesiu 115. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1867 | 130 | W Garsku 94 osoby, w Zalesiu 121. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 102 | 10 domów. W samym Grodzisku 80 osób, w folwarku Hütten 22. W Garsku 76 osób, w Zalesiu 115. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 112 | 52 mężczyzn i 60 kobiet. W Garsku 58 osób. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
 | 1895 | 108 | 96 ewangelików i 12 katolików. W Garsku 66 osób. [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 101 | Pięcioro katolików mówiło po polsku. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
 | 1910 | 107 | 78 ewangelików i 29 katolików. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) |
-| 1925 | 147 | Odczyt wtórny. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
-| 1933 | 129 | Spis powszechny. Cała gmina. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 86 | Cała gmina, 17 gospodarstw domowych. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 2009 | 15 | W Garsku 39 osób. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) |
-| 2025 | 13 | W Garsku 24 osoby. [75](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
+| 1925 | 147 | Odczyt wtórny. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
+| 1933 | 129 | Spis powszechny. Cała gmina. [79](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 86 | Cała gmina, 17 gospodarstw domowych. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) [79](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 2009 | 15 | W Garsku 39 osób. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) |
+| 2025 | 13 | W Garsku 24 osoby. [76](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) |
 
 ### Imiona i nazwiska
 
@@ -446,9 +468,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Rittersberg, Kreis Schlochau*, a dla Garska *Gertzberg*, *Görzberg* albo *Gerzberg*. Zalesie to *Richenwalde*.
 
-Od 1874 roku wszystkie trzy miejsca miały urząd stanu cywilnego w Gockowie (*Gotzkau*). [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Wcześniejsze wpisy ewangelickie są od 1691 roku we wspólnych księgach Olszanowa. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Od 1894 roku Grodzisko i Zalesie należały do pastora w Rzeczenicy, Garsk pozostał przy Olszanowie. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
+Od 1874 roku wszystkie trzy miejsca miały urząd stanu cywilnego w Gockowie (*Gotzkau*). [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Wcześniejsze wpisy ewangelickie są od 1691 roku we wspólnych księgach Olszanowa. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Od 1894 roku Grodzisko i Zalesie należały do pastora w Rzeczenicy, Garsk pozostał przy Olszanowie. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760) [19](https://www.digitale-sammlungen.de/de/view/bsb10014910?page=398)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -496,7 +518,7 @@ Miejsce urzędu stanu cywilnego od 1874 roku. [30](https://www.digitale-sammlun
 
 ### Olszanowo (Elsenau)
 
-Stąd dojeżdżał pastor. Dziś siedziba sołectwa. [15](https://archive.org/details/10000859bsb/page/n335/mode/1up) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+Stąd dojeżdżał pastor. Dziś siedziba sołectwa. [15](https://archive.org/details/10000859bsb/page/n335/mode/1up) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 **Kroniki okolicy** [Gockowo](https://adamzorib.github.io/gockowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Łoża](https://adamzorib.github.io/loza/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Breńsk](https://adamzorib.github.io/brensk/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -510,11 +532,11 @@ Długie budynki wokół podwórza. W 1906 roku spłonęły tu stajnie i stodo
 
 ### Kościół i cmentarz (Kirche und Friedhof)
 
-Kilka małych krzyżyków i jeden gruby. Gruby to najpewniej znak kościoła bez wieży. W 1992 roku widać tu było fundamenty muru. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+Kilka małych krzyżyków i jeden gruby. Gruby to najpewniej znak kościoła bez wieży. W 1992 roku widać tu było fundamenty muru. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
 
 ### Wielki głaz (Err. Block)
 
-Skrót N.D. oznacza pomnik przyrody. Najpewniej to głaz o obwodzie 14 metrów. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [68](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
+Skrót N.D. oznacza pomnik przyrody. Najpewniej to głaz o obwodzie 14 metrów. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [69](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
 
 ### Szkoła (Schule)
 
@@ -530,19 +552,19 @@ W 1885 roku były tu trzy domy i 32 mieszkańców. [51](http://maps.mapywig.o
 
 ### Góra Wieżowa (Turm-Berg)
 
-222,9 metra nad poziomem morza. Najwyższe miejsce w powiecie człuchowskim. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+222,9 metra nad poziomem morza. Najwyższe miejsce w powiecie człuchowskim. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ## Rittersberg und Gertzberg im Kreis Schlochau
 
 Grodzisko, bis 1945 Rittersberg, und Garsk, früher Gertzberg, gehören heute zur Gemeinde Rzeczenica (Stegers). In einem Privileg für den Müller von Kramsk vom 15. November 1521 stehen beide Namen: „circa Grodzisko“ und „circa limites Garsk“. Ob mit Grodzisko das heutige Dorf gemeint ist, bezweifeln wir: Neben der Mühle liegen zwei alte Burgwälle. [5](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [52](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
-Bis 1775 gehörte Rittersberg der Fürstin Isabella Czartoryska geb. von Flemming. 1776 hieß es, der Fürst habe das Gut dem Grafen Flemming „zum Präsent“ gemacht. Um 1840 war Köhne von Wrancke-Deminski Besitzer, 1885 von Livonius, 1888 bis mindestens 1890 die National-Hypotheken-Credit-Gesellschaft in Stettin, ab 1891 Paul Finck, 1922 Walter Kuhse. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/138) [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [50](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+Bis 1775 gehörte Rittersberg der Fürstin Isabella Czartoryska geb. von Flemming. 1776 hieß es, der Fürst habe das Gut dem Grafen Flemming „zum Präsent“ gemacht. Um 1840 war Köhne von Wrancke-Deminski Besitzer, 1885 von Livonius, 1888 bis mindestens 1890 die National-Hypotheken-Credit-Gesellschaft in Stettin, ab 1891 Paul Finck, 1922 Walter Kuhse. [12](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/28) [13](https://digital.martin-opitz-bibliothek.de/detailseite/id/3321/page/138) [20](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [50](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
 
 Vom Görzberg stammt die 1878 beschriebene Urne mit der Zeichnung eines Wagens, bekannt als „Urne von Elsenau“. 1847 wurde dort das Grundstück Nr. 4 von Heinrich Friedrich Böhm versteigert. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864) [25](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472)
 
 Einwohner: Rittersberg 112 (1885) und 107 (1910), Gertzberg 58 (1885) und 66 (1895). [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) [39](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
-Zur Familienforschung: Standesamt Gotzkau seit 1. Oktober 1874. Evangelische Kirchenbücher ab 1691 bei der Pfarrei Elsenau, ab 1894 Stegers. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
+Zur Familienforschung: Standesamt Gotzkau seit 1. Oktober 1874. Evangelische Kirchenbücher ab 1691 bei der Pfarrei Elsenau, ab 1894 Stegers. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 ## Źródła i opracowania
 
@@ -740,92 +762,113 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Monitor Polski 1950, nr A-8, poz. 76](https://eli.gov.pl/api/acts/MP/1950/76/text/I/M19500076.pdf#page=12) · PL  
    Garsk. Urzędowa nazwa Garsk, zarządzenie z 15 XII 1949. — Tekst rozpoznany maszynowo · XII 2026
 
-65. [Rocznik Statystyczny Powiatu Człuchów, R. 1, 1971, tabl. 4 (50)](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
+65. [Słupskie Studia Historyczne, nr 2, 1993, podziały administracyjne powiatu](https://polona.pl/preview/9a3ad16a-b5e5-4aac-ac74-d704cbd905fb) · PL  
+   S. 158–162: 1954 Grodzisko do gromady Rzeczenica, Zalesie do gromady Wyczechy; potem Zalesie do Rzeczenicy. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Rocznik Statystyczny Powiatu Człuchów, R. 1, 1971, tabl. 4 (50)](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) · PL  
    Grodzisko. S. 150: grunty orne w 1970 roku 143 ha, z tego gospodarstwa indywidualne 27 ha; najwięcej klasy V. — Odczyt ze skanu · XII 2026
 
-66. [Głos Słupski, nr 188 z 7 VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) · PL  
+67. [Głos Słupski, nr 188 z 7 VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) · PL  
    Grodzisko. Zespół łąkarski z Grodziska skreślony z konkursu. — Tekst rozpoznany maszynowo · XII 2026
 
-67. [Głos Słupski nr 180, 29 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
+68. [Głos Słupski nr 180, 29 VI 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
    Garsk. Trasa wycieczki: stare drewniane chaty, często pod strzechą; za wsią wały ziemne, „prawdopodobnie pozostałości po grodzisku”. — Tekst rozpoznany maszynowo · XII 2026
 
-68. [Western Pomerania, opis głazów narzutowych regionu](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) · PL  
+69. [Western Pomerania, opis głazów narzutowych regionu](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) · PL  
    Grodzisko. Głaz w lesie 800 m na północ od Grodziska: obwód 14 m, wysokość 2 m, pomnik przyrody od 1971 roku. — Opracowanie wtórne · odczyt XII 2026
 
-69. [Ł. Sikorra, Atlas cmentarzy ewangelickich, Grodzisko](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) · PL  
+70. [Ł. Sikorra, Atlas cmentarzy ewangelickich, Grodzisko](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) · PL  
    Grodzisko. Dzieje wsi, kataster 1773, wykaz 1818, cmentarz z połowy XIX wieku; karta z 30 IX 1992. — Opracowanie wtórne · odczyt XII 2026
 
-70. [Dziennik Bałtycki, 18 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) · PL  
+71. [Dziennik Bałtycki, 18 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) · PL  
    Zalesie. Pożar pustej chlewni, straty ok. 400 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Dziennik Człuchowski, 17 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642) · PL  
+72. [Dziennik Człuchowski, 17 XI 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642) · PL  
    Garsk. Myśliwy zastrzelił byka zamiast dzika. — Tekst rozpoznany maszynowo · XII 2026
 
-72. [Dziennik Człuchowski, 1 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) · PL  
+73. [Dziennik Człuchowski, 1 II 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) · PL  
    Garsk. Spór o drogę i wykopywanie kamieni. — Tekst rozpoznany maszynowo · XII 2026
 
-73. [Dziennik Człuchowski, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
+74. [Dziennik Człuchowski, 7 V 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625) · PL  
    Zalesie. 115 mieszkańców, boisko, przystanek; podany rok 1367 bez źródła. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [Dziennik Człuchowski, 2 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) · PL  
+75. [Dziennik Człuchowski, 2 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) · PL  
    Grodzisko, Garsk. Sołectwo Olszanowo: Garsk 39, Grodzisko 15, Olszanowo 132 mieszkańców. — Tekst rozpoznany maszynowo · XII 2026
 
-75. [Raport o stanie gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
+76. [Raport o stanie gminy Rzeczenica za 2025 rok](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) · PL  
    Grodzisko, Garsk. Stan na 31 XII 2025: Garsk 24, Grodzisko 13. — Opracowanie wtórne · odczyt XII 2026
 
-76. [Friedrich Wilhelm Kasiski, Wikipedia (de)](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) · DE  
+77. [Friedrich Wilhelm Kasiski, Wikipedia (de)](https://de.wikipedia.org/wiki/Friedrich_Wilhelm_Kasiski) · DE  
    Major, badacz szyfrów i zbieracz starożytności, ur. 1805 w Człuchowie, zm. 1881 w Szczecinku. — Opracowanie wtórne · odczyt XII 2026
 
-77. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+78. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
    S. 490–491, nr 163 „Rittersberg”: 102 osoby, 10 domów; w 1867 roku 130 osób. Garsk: s. 484–485, nr 34 „Gertzberg”. Zalesie: s. 490–491, nr 162 „Richenwalde”. — Odczyt ze skanu · XII 2026
 
-78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+79. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Rittersberg: 1925: 147, 1933: 129, 1939: 86. — Sprawdzono ze źródłem · XII 2026
 
-79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-80. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48) · DE  
+81. [Program gimnazjum w Szczecinku (Neustettin), 1909](https://archive.org/details/kpbc.umk.pl.1693_Neustettin_programm_1909_001_236255/page/n48) · DE  
    S. 47: album uczniów gimnazjum, wpis z 1797 roku. — Odczyt ze skanu · XII 2026
 
-81. [Jahrbuch des Deutschen Luftfahrer-Verbandes 1914, lista pilotów](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up) · DE  
+82. [Jahrbuch des Deutschen Luftfahrer-Verbandes 1914, lista pilotów](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up) · DE  
    S. 128, poz. 306: v. Livonius, Joachim Friedrich, porucznik, ur. 2 I 1887 Rittersberg (Westpr.), dwupłatowiec Bristol, lotnisko Halberstadt, licencja nr 379 z 17 IV 1913. — Odczyt ze skanu · XII 2026
 
-82. [A. v. Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) · DE  
+83. [A. v. Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) · DE  
    S. 185 i następna: Joachim Friedrich v. Livonius, ur. w Rittersbergu, porucznik 4. pułku grenadierów, zginął 15 XI 1914 pod Gołdapią; brat Hans-Henning ur. 1894 w Szczecinku, zginął 16 IX 1916 w Karpatach; rodzice Oscar i Jane. — Odczyt ze skanu · XII 2026
 
-83. [Statistik des Conitzer Kreises nebst einem Ortschafts-Verzeichniß, 1846](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up) · DE  
+84. [Statistik des Conitzer Kreises nebst einem Ortschafts-Verzeichniß, 1846](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up) · DE  
    S. 41: wyrób sera; poziom osiągnięty „już w powiecie człuchowskim (w Rittersbergu)”. — Odczyt ze skanu · XII 2026
 
-84. [Genealogisches Handbuch bürgerlicher Familien, t. 155 (Deutsches Geschlechterbuch), rodzina Castner](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up) · DE  
+85. [Genealogisches Handbuch bürgerlicher Familien, t. 155 (Deutsches Geschlechterbuch), rodzina Castner](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up) · DE  
    Mathilde Nadal ur. w Rittersbergu 23 VIII 1817; ojciec Jakob Nadal (1769–1846), „Gutsbesitzer zu Rittersberg”. — Tekst rozpoznany maszynowo · XII 2026
 
-85. [Amtsblatt der Regierung zu Marienwerder, dodatek ogłoszeniowy do nr 26, 1 VII 1863](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) · DE  
+86. [Amtsblatt der Regierung zu Marienwerder, dodatek ogłoszeniowy do nr 26, 1 VII 1863](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861) · DE  
    Umowa przedślubna: woźnica August Hinkelmann z Rittersbergu i Charlotte Krüger z Przechlewa, 19 VI 1863. — Tekst rozpoznany maszynowo · XII 2026
 
-86. [Amtsblatt der Regierung zu Marienwerder, nr 44, 1894](https://archive.org/details/pbc.gda.pl.Nr_44_75146) · DE  
+87. [Amtsblatt der Regierung zu Marienwerder, nr 44, 1894](https://archive.org/details/pbc.gda.pl.Nr_44_75146) · DE  
    Urzędowe ogłoszenie nr 15, dokument z 10 X 1894: ewangelickie gminy Rittersberg i Gockowo odłączone od Olszanowa i połączone z nową parafią w Rzeczenicy od 1 XI 1894. — Tekst rozpoznany maszynowo · XII 2026
 
-87. [Wikipedia (de), Elvira Castner](https://de.wikipedia.org/wiki/Elvira_Castner) · DE  
+88. [Wikipedia (de), Elvira Castner](https://de.wikipedia.org/wiki/Elvira_Castner) · DE  
    Córka Mathilde Nadal; dentystka po studiach w Baltimore, 1 X 1894 otworzyła szkołę ogrodniczą dla kobiet; ogrodem rodziców zajmowała się matka. — Opracowanie wtórne · odczyt XII 2026
 
-88. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
+89. [„Thorner Zeitung”, nr 252, 27 października 1898, s. 2](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1) · DE  
    Proces o oswojone prosię małżonków Steinke z Rittersberger Hütte. — Odczyt ze skanu · XII 2026
 
-89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+90. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 19 wpisów z miejscem Rittersberg, Kreis Schlochau, 13 różnych nazwisk z imieniem, 3 ze słowem „tot”. Także z przekręconą nazwą, na przykład Riffersberg. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-90. [„Danziger Zeitung”, Gdańsk, nr 636, 26 czerwca 1860](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0) · DE  
+91. [„Danziger Zeitung”, Gdańsk, nr 636, 26 czerwca 1860](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0) · DE  
    Wiadomości urzędowe: Koehne von Wrancke-Deminski z Rittersbergu, powiat człuchowski, honorowym rycerzem zakonu joannitów — Odczyt ze skanu · XII 2026
 
-91. [„Der Gesellige”, Grudziądz, nr 286, 5 grudnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) · DE  
+92. [„Der Gesellige”, Grudziądz, nr 286, 5 grudnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) · DE  
    Ogłoszenie nr 2158: Marie Topel, Rittersberg, powiat człuchowski, szuka posady dla siostry — Odczyt ze skanu · XII 2026
 
-92. [„Der Gesellige”, Grudziądz, nr 248, 23 października 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) · DE  
+93. [„Der Gesellige”, Grudziądz, nr 248, 23 października 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) · DE  
    Ogłoszenie: Finck, Rittersberg, powiat człuchowski, sprzedaje byki rasy holenderskiej — Odczyt ze skanu · XII 2026
 
-93. [„Die Presse”, Toruń, nr 29, 4 lutego 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) · DE  
+94. [„Die Presse”, Toruń, nr 29, 4 lutego 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) · DE  
    Wykaz chorób zwierząt w rejencji: pryszczyca w Rittersbergu i Elsenau, powiat człuchowski — Odczyt ze skanu · XII 2026
+
+95. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 5 X 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) · PL  
+   S. 3: gmina Rzeczenica zapowiada wodociąg do Garska, 180 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+96. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 IX 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) · PL  
+   S. 7: wodę doprowadzono do Olszanowa i Garska. — Tekst rozpoznany maszynowo · XII 2026
+
+97. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   S. 28: kanalizacja dla Breńska, Gockowa, Zalesia, Olszanowa i Garska. — Tekst rozpoznany maszynowo · XII 2026
+
+98. [Głos Pomorza, 6–7 II 1989, nr 31](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909) · PL  
+   S. 8: punkty biblioteczne w gminie Rzeczenica są wszędzie z wyjątkiem Zalesia. — Tekst rozpoznany maszynowo · XII 2026
+
+99. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) · PL  
+   S. 2: rozmowa z nowym radnym z Zalesia. — Tekst rozpoznany maszynowo · XII 2026
+
+100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
+   S. 1: zapowiedź wyborów uzupełniających, 231 uprawnionych, po raz pierwszy lokal w Breńsku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
