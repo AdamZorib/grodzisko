@@ -439,7 +439,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1818 | 88 | 11 dymów. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) |
-| przed 1867 | 85 | 9 domów. Druk z 1868 roku. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/2up) |
+| 1864 | 85 | 9 domów. Druk z 1868 roku. [29](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/2up) |
 | 1867 | 130 | W Garsku 94 osoby, w Zalesiu 121. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1871 | 102 | 10 domów. W samym Grodzisku 80 osób, w folwarku Hütten 22. W Garsku 76 osób, w Zalesiu 115. [78](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
 | 1885 | 112 | 52 mężczyzn i 60 kobiet. W Garsku 58 osób. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
