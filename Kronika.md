@@ -52,7 +52,7 @@ Zagrody Gertzberg nad jeziorem Krępsko. Na końcu półwyspu napis „Burgwall�
 
 ### Kościół, o który się spierano
 
-Pewne wiadomości o samej wsi zaczynają się w siedemnastym wieku. Synod katolicki z 1628 roku skarżył się, że „heretycy” zabrali i zbezcześcili tutejszy kościół. [10](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Ewangelicy pisali później coś innego: że był ich od początku. [11](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=170) W 1648 roku szlachcic Zychcki płacił podatek od dwóch włók i trzech ogrodników. [8](https://www.digitale-sammlungen.de/de/view/bsb11523039?page=647) Bogactwa tu nie było.
+Pewne wiadomości o samej wsi zaczynają się w siedemnastym wieku. Synod katolicki z 1628 roku skarżył się, że „heretycy” zabrali i zbezcześcili tutejszy kościół. [10](https://polona.pl/preview/9d91be6d-bc8e-441a-a428-af594d191155) Ewangelicy pisali później coś innego: że był ich od początku. [11](https://www.digitale-sammlungen.de/de/view/bsb10449712?page=170) W 1648 roku szlachcic Zychcki płacił podatek od dwóch włók i trzech ogrodników. [8](https://www.digitale-sammlungen.de/de/view/bsb11523039?page=647)
 
 ### Zalesie: 55 włók i nikogo
 
@@ -60,11 +60,11 @@ W sąsiednim Zalesiu poborca w 1570 roku zapisał po łacinie, że wieś ma 5
 
 W 1653 roku stała w Zalesiu drewniana kaplica, którą protestanci musieli oddać katolikom. Ksiądz przyjeżdżał do niej z [Gwieździna](https://adamzorib.github.io/gwiezdzin/), ale mieszkańcy byli luteranami. Czterdzieści lat później kaplica była spalona. [9](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=81)
 
-## 1772–1871 · Prezent od księcia, chłopak bez imienia i trzysta owiec
-
 ### Sędzia w Zalesiu
 
 Część Zalesia należała do Melchiora von Borne, sędziego ziemskiego z Człuchowa. Umarł w Zalesiu 4 czerwca 1743 roku. Miał siedemdziesiąt lat. Pochowano go w kościele w [Przechlewie](https://adamzorib.github.io/przechlewo/). [12](https://www.digitale-sammlungen.de/de/view/bsb11606827?page=218)
+
+## 1772–1871 · Prezent od księcia, chłopak bez imienia i trzysta owiec
 
 ### Czterech właścicieli w trzy lata
 
@@ -96,17 +96,19 @@ Carl David Hencke był synem właściciela majątku Rittersberg, najpewniej Grod
 
 Jesienią 1835 roku na drodze pod Rittersbergiem zatrzymano chłopaka. Miał około dziewiętnastu lat i ani jednego dokumentu. Mówił językiem, którego nikt nie rozumiał, „przypuszczalnie polskim albo rosyjskim”. Próbowano na migi. Też nic. [19](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=670)
 
-Urzędnicy uznali go za upośledzonego i odesłali do zakładu poprawczego w Grudziądzu. Potem wydrukowali rysopis: niski, jasne włosy, niebieskie oczy, tępy nos. Niebieska wełniana kurtka, brązowa kamizelka, filcowy kapelusz. [19](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=670) Czy ktoś go rozpoznał, nie wiemy. O butach w opisie nie ma słowa.
+Urzędnicy uznali go za upośledzonego i odesłali do zakładu poprawczego w Grudziądzu. Potem wydrukowali rysopis: niski, jasne włosy, niebieskie oczy, tępy nos. Niebieska wełniana kurtka, brązowa kamizelka, filcowy kapelusz. [19](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=670) Czy ktoś go rozpoznał, nie wiemy.
 
 ![Kto go zna?](assets/nieznajomy1835.webp)
 
 Ogłoszenie z rysopisem nieznajomego spod Rittersbergu. [19](https://www.digitale-sammlungen.de/de/view/bsb10795745?page=670)
 
-### Trzysta owiec za dużo
+### Mathilde i jej córki dentystki
 
 W 1817 roku majątek miał najpewniej Jakob Nadal. W sierpniu urodziła mu się w Rittersbergu córka Mathilde. Wyszła za aptekarza z Sępólna i miała z nim dwanaścioro dzieci. Trzy córki zostały dentystkami. Mathilde zmarła w Berlinie, mając osiemdziesiąt lat. [87](https://archive.org/details/genealogischesha155grli/page/n97/mode/1up)
 
-Najbardziej znana była Elvira Castner. Skończyła studia w Baltimore, w Ameryce, i leczyła zęby w Berlinie. W 1894 roku otworzyła szkołę ogrodniczą dla kobiet. O roślinach uczyła ją w dzieciństwie matka, która sama zajmowała się ogrodem. [90](https://de.wikipedia.org/wiki/Elvira_Castner)
+Najbardziej znana z córek była Elvira Castner. Skończyła studia w Baltimore, w Ameryce, i leczyła zęby w Berlinie. W 1894 roku otworzyła szkołę ogrodniczą dla kobiet. O roślinach uczyła ją w dzieciństwie matka, która sama zajmowała się ogrodem. [90](https://de.wikipedia.org/wiki/Elvira_Castner)
+
+### Trzysta owiec za dużo
 
 Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Köhne. W latach czterdziestych król dał mu szlachectwo. Zawdzięczał je teściowi, porucznikowi von Wrancke-Deminskiemu, który go usynowił. [21](https://www.digitale-sammlungen.de/de/view/bsb11176981?page=118) W czerwcu 1844 roku nowy pan von Wrancke-Deminski ogłosił, że sprzeda trzysta owiec matek i jagniąt, bo ma ich za dużo. [23](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
@@ -114,11 +116,13 @@ Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Kö
 
 „Można je obejrzeć w każdej chwili”. Podpisał właściciel, świeżo upieczony szlachcic. [23](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
-W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a mały dzwon wisiał obok, w osobnej dzwonnicy. Pastor, który opisywał kościoły w całej prowincji, zanotował: „wnętrze ubogie”. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Należeli do niego ewangelicy aż z Gwieździna. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=278) W 1853 roku wyszła tu za mąż córka właściciela. [28](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
+W 1853 roku wyszła tu za mąż córka właściciela. [28](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725) W czerwcu 1860 roku gazeta podała, że książę regent mianował Köhnego von Wrancke-Deminskiego honorowym rycerzem zakonu joannitów. Do tego zakonu należała ewangelicka szlachta. Gazeta nazwała Köhnego też dyrektorem ziemstwa, czyli banku właścicieli ziemskich. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
 
-W czerwcu 1860 roku gazeta podała, że książę regent mianował Köhnego von Wrancke-Deminskiego honorowym rycerzem zakonu joannitów. Do tego zakonu należała ewangelicka szlachta. Gazeta nazwała Köhnego też dyrektorem ziemstwa, czyli banku właścicieli ziemskich. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
+### Kradzione sukno
 
-### Ser na poziomie
+Jesienią 1843 roku Ziemann z Zalesia kupił trzy i pół łokcia cienkiego czarnego sukna. Był stelmachem, czyli robił wozy. Sprzedawca okazał się złodziejem. Sąd szukał potem w gazecie prawdziwego właściciela. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=317)
+
+### Ser z Rittersbergu
 
 W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napisał, że jest coraz lepszy, ale zmienia się to powoli. Sera z Żuław raczej nie wyprze. Z delikatniejszymi serami z Pomorza mógłby wygrać, gdyby był tak dobry jak ten, który już się robi „w powiecie człuchowskim (w Rittersbergu)”. [86](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
@@ -126,7 +130,11 @@ W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napi
 
 Opis sąsiedniego powiatu chojnickiego chwali ser „w Rittersbergu”, dzisiejszym Grodzisku. [86](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
-To jedyna pochwała tutejszego wyrobu, jaką znamy. Majątek miał wtedy von Wrancke-Deminski, ten od trzystu owiec. Czy był to ser owczy, czy krowi, autor nie napisał.
+Majątek miał wtedy von Wrancke-Deminski, ten od trzystu owiec. Czy był to ser owczy, czy krowi, autor nie napisał.
+
+### Kościół bez wieży
+
+W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a mały dzwon wisiał obok, w osobnej dzwonnicy. Pastor, który opisywał kościoły w całej prowincji, zanotował: „wnętrze ubogie”. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Należeli do niego ewangelicy aż z Gwieździna. [22](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=278)
 
 ### Garsk: zagroda numer cztery
 
@@ -196,13 +204,9 @@ W Rittersberger Hütte, najpewniej jednej z osad wokół Grodziska, mieszkali 
 
 Sąd im nie uwierzył. Dostali po trzy tygodnie więzienia. Resztę tej historii opowiada [kronika Krępska](https://adamzorib.github.io/krepsk/#prosie1898), bo stamtąd była kobieta, która prosię kupiła.
 
-### Sto osób i trochę
+### Ilu ludzi tu mieszkało
 
-Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał 58, potem 66. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [41](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu było ich nieco więcej, 123. W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
-
-### Sukno i żurawie
-
-Z Zalesia mamy jeszcze dwa drobne zapisy. Jesienią 1843 roku stelmach Ziemann kupił trzy i pół łokcia cienkiego czarnego sukna. Sprzedawca okazał się złodziejem. Sąd szukał potem w gazecie prawdziwego właściciela. [24](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=317) W 1907 roku leśniczy Vogel doniósł badaczom ptaków, że na bagnach w tutejszym lesie co roku gnieździ się kilka par żurawi. [51](https://archive.org/details/ornithologische321907deut)
+Od 1885 do 1910 roku liczba mieszkańców Grodziska prawie się nie zmieniała: 112, potem 107. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W 1925 roku było ich 147, w 1933 roku 129, a w 1939 już tylko 86. Skąd ten spadek, nie wiemy. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [81](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) Garsk miał w 1885 roku 58 mieszkańców, a w 1895 roku 66. [34](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [41](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) W Zalesiu mieszkały w 1910 roku 123 osoby. [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3) W listopadzie 1900 roku wystawiono Zalesie na sprzedaż z gorzelnią i cegielnią, w całości albo po kawałku. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952) Późniejsze spisy podają tę samą powierzchnię, więc podziału najwyraźniej nie było. [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
 ![Spis z 1910 roku](assets/spis1910.webp)
 
@@ -216,11 +220,15 @@ Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzg
 
 Kamienie zostawione przez lądolód między Olszanowem a Zalesiem. Fot. Günther Maas. [47](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
 
-### Listopad 1906
+### Pożar w majątku
 
-Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po żniwach. Zginęły 32 świnie. Konie i bydło udało się wyprowadzić. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
+W listopadzie 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po żniwach. Zginęły 32 świnie. Konie i bydło udało się wyprowadzić. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592494)
 
-### Jedyna córka
+### Żurawie na bagnach
+
+W 1907 roku leśniczy Vogel doniósł badaczom ptaków, że na bagnach w lesie koło Zalesia co roku gnieździ się kilka par żurawi. [51](https://archive.org/details/ornithologische321907deut)
+
+### Ostatnie lata Paula Fincka
 
 W styczniu 1902 roku w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/) założono spółdzielczą gorzelnię. Do jej zarządu wszedł Paul Finck z Rittersbergu. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27)
 
@@ -272,21 +280,21 @@ Na początku lutego 1917 roku gazeta podała, że w Grodzisku i w [Olszanowie
 
 W 1922 roku właścicielem Rittersbergu był Walter Kuhse. [52](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Dwa lata wcześniej jego dwór szukał przez berlińską gazetę „doświadczonej i godnej zaufania” gospodyni. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QHWC2N3HE67FJJ5N5HF4F5KCO7Z7XPOC?issuepage=4) Trzy czwarte ziemi w gminie należało do dwóch majątków, Rittersbergu i Adlig Hütten. Obok nich było pięć zwykłych gospodarstw. [60](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W Zalesiu chłopskiej ziemi nie było wcale. W 1928 roku połączono je z [Gockowem](https://adamzorib.github.io/gockowo/) w jedną gminę. [61](https://www.territorial.de/pommern/schlocha/loosen.htm) [60](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
-### Szkoła za wsią
+### Szkoła przy szosie i wzorcowe wzgórza
 
 Na mapie z 1935 roku szkoła stoi samotnie przy szosie do Gwieździna, kilometr od dworu. Na południu wyrasta Turm-Berg, czyli Góra Wieżowa. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) Krajobraz uznano za wzorcowy. Kalendarz na 1938 rok pisał, że rzadko gdzie widać tak dobrze, co zrobił lądolód. W lasku pod wsią leżał głaz o obwodzie piętnastu metrów. Planowano tam rezerwat. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
 
 ### Garsk: paproć, lipa i dwa buki
 
-W 1937 roku nauczyciel i przyrodnik Frase znalazł na zboczu nad jeziorem zachyłkę oszczepowatą, rzadką paproć. [57](https://archive.org/details/flora-von-ost-und-westpreussen-1898-1940-1) Dwa lata później lipę i dwa buki w Gertzbergu wpisano na listę pomników przyrody. [58](https://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166) Osada miała więc więcej chronionych drzew niż niejedno miasto.
+W 1937 roku nauczyciel i przyrodnik Frase znalazł na zboczu nad jeziorem zachyłkę oszczepowatą, rzadką paproć. [57](https://archive.org/details/flora-von-ost-und-westpreussen-1898-1940-1) Dwa lata później lipę i dwa buki w Gertzbergu wpisano na listę pomników przyrody. [58](https://bibliotekacyfrowa.eu/Content/677/Image00001.pdf#page=166)
 
-### Sześćdziesiąt kilogramów
+### Dzwon z 1778 roku
 
 W 1942 roku spisano dzwony, które wojsko mogło zabrać na metal. Ten z Grodziska ważył około sześćdziesięciu kilogramów. Odlał go w 1778 roku E. F. Koch ze Szczecinka. Napis głosił: „Gott allein die Ehre”, Bogu samemu chwała. [59](https://dlibra.bibliotekaelblaska.pl/dlibra/publication/46108) Co się z nim stało, nie wiemy. Nie wiemy też, kiedy znikł kościół. Mapa z lat 1934–1935 najpewniej jeszcze go pokazuje: na cmentarzu obok małych krzyżyków jest jeden gruby. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg)
 
-### 26 lutego 1945 roku
+### Wchodzi Armia Czerwona
 
-Pod tą datą kalendarz wydrukowany w 1970 roku podaje zajęcie Grodziska przez Armię Czerwoną. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji świadków nie znaleźliśmy.
+Kalendarz wydrukowany w 1970 roku podaje, że Armia Czerwona zajęła Grodzisko 26 lutego 1945 roku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Relacji świadków nie znaleźliśmy.
 
 ## Od 1945 · Dziewięć rodzin, wielki głaz i byk
 
@@ -304,15 +312,21 @@ W 1954 roku Grodzisko trafiło do gromady, czyli małej gminy, w Rzeczenicy. 
 
 Gromada Grodzisko i majątek Rudy, dawne Hütten, w dzienniku wojewódzkim. [65](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb)
 
+### Łąki i słaba ziemia
+
+W 1967 roku zespół z Grodziska wykreślono z konkursu na zadbane łąki. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W 1970 roku ze 143 hektarów pól tylko 27 uprawiali rolnicy indywidualni, a większość ziemi była słaba. [68](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kto gospodarował na reszcie, tabela nie mówi.
+
 ### Wielki głaz
 
-W lesie 800 metrów na północ od Grodziska leży głaz, który ma 14 metrów w obwodzie i dwa metry wysokości. Od 1971 roku jest pomnikiem przyrody. [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Zaznaczono go już na niemieckiej mapie. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Przywlókł go tu lądolód.
+W lesie 800 metrów na północ od Grodziska leży głaz, który ma 14 metrów w obwodzie i dwa metry wysokości. [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Kalendarz na 1938 rok podał piętnaście metrów, najpewniej o tym samym głazie. [56](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574) Od 1971 roku jest pomnikiem przyrody. [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Zaznaczono go już na niemieckiej mapie. [53](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2268_Stegers_1935.jpg) [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy) Przywlókł go tu lądolód.
 
 ### Strzechy i wały
 
 W czerwcu 1971 roku gazeta zachęcała do wycieczki wokół jezior. O Garsku pisała: „W niej chaty stare, drewniane, często kryte strzechą. Za wsią wały ziemne”. Drogę powrotną do Gwieździna, wysokim brzegiem jeziora, nazwała przepiękną. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-Na roli było gorzej. W 1967 roku zespół z Grodziska wykreślono z konkursu na zadbane łąki. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66702) W 1970 roku ze 143 hektarów pól tylko 27 uprawiali rolnicy indywidualni, a większość ziemi była słaba. [68](https://polona.pl/preview/41e6c0da-290b-4c9e-8b2b-4c0c01683100) Kto gospodarował na reszcie, tabela nie mówi.
+### Książki wszędzie poza Zalesiem
+
+W lutym 1989 roku pracownica biblioteki w Rzeczenicy mówiła, że punkty z książkami są w całej gminie, „wszędzie z wyjątkiem Zalesia”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
 ### Woda dla Garska
 
@@ -328,15 +342,13 @@ Jesienią 2006 roku myśliwy polował po ciemku pod Garskiem. Chciał trafić d
 
 ### Cztery kilometry od autobusu
 
-W lutym 1989 roku pracownica biblioteki w Rzeczenicy mówiła, że punkty z książkami są w całej gminie, „wszędzie z wyjątkiem Zalesia”. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
-
 W lipcu 2007 roku do Zalesia nie dojeżdżał żaden autobus, bo były wakacje. W roku szkolnym przyjeżdżał przynajmniej szkolny. Mówił o tym nowy radny, który sam mieszkał w Zalesiu. Autobus ze Świdwina jechał przez Breńsk. Radny chciał, żeby latem zbaczał z drogi cztery kilometry i zabierał ludzi z Zalesia i Gockowa. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Czy się udało, nie wiemy.
 
 Radnego wybrano w wyborach uzupełniających. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Mieszkańcy Zalesia mieli wtedy po raz pierwszy głosować w [Breńsku](https://adamzorib.github.io/brensk/). Wcześniej musieli jechać do Rzeczenicy. [102](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
 ### Kamienie i błoto
 
-Lądolód, który przywlókł wielki głaz, zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ### Dziś
 
@@ -372,17 +384,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 VI 1844** — Trzysta owiec na sprzedaż. [23](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=480)
 
-**1846** — Nowy kościół. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
+**1846** — Nowy kościół z belek i gliny. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up)
 
 **1846** — Druk chwali ser z Rittersbergu. [86](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
 
 **6 IX 1847** — Licytacja zagrody Böhma. [26](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=472)
 
-**24 V 1853** — Ślub córki właściciela. [28](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
-
 **VI 1860** — Gazeta: właściciel zostaje honorowym rycerzem zakonu joannitów. [93](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
-
-**19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [88](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
 
 **18 IX 1865** — Pierwszy termin licytacji majątku. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H5CX62GAQHJVAP2KLRH4A5GJTHOAWAM3?issuepage=11)
 
@@ -390,21 +398,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 X 1874** — Osady trafiają do urzędu stanu cywilnego w Gockowie. [31](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
 
+**III 1875** — Kolonię Garsk przyłączono do gminy Olszanowo. [33](https://www.digitale-sammlungen.de/de/view/bsb11313993?page=86)
+
 **1878** — Albert Voss opisuje urnę z wozem. [1](https://www.digitale-sammlungen.de/de/view/bsb11369005?page=864)
 
 **19 III 1890** — Bank nie może sprzedać majątku. [36](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
 
-**1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [40](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
+**1891** — Na majątku gospodaruje już Paul Finck. [38](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=310)
 
-**XII 1896** — Marie Topel szuka posady dla siostry. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
+**1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [40](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
 **19 VII 1897** — Ostre strzelanie w okolicy. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
 
-**9 VI 1898** — Znika oswojone prosię państwa Steinke. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
-
 **VIII 1898** — Wdowa Butt z Zalesia dostaje trzy dni aresztu. Kiedy szła do więzienia za córkę, podała fałszywe nazwisko. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6)
-
-**X 1900** — Finck sprzedaje byki rasy holenderskiej. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
 
 **6 XI 1900** — Zalesie na sprzedaż. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
 
@@ -414,15 +420,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 107 mieszkańców Grodziska. [50](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
-**V 1911** — Zaręczyny Erny Finck. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5)
-
 **17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [84](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 **VII 1913** — Gazeta podaje cenę Rittersbergu: 350 tysięcy marek. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3)
 
 **1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [92](https://doi.org/10.5281/zenodo.18330751)
-
-**II 1915** — Trzy konie z ogonami do ziemi na sprzedaż. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10)
 
 **II 1917** — Gazeta podaje, że w Grodzisku jest pryszczyca. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
 
@@ -441,8 +443,6 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **4 III 1966** — Osada w Grodzisku w rejestrze zabytków. [4](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 **1971** — Głaz zostaje pomnikiem przyrody. [71](http://westernpomerania.com.pl/gm-Rzeczenica-606+680/grodzisko-glaz-narzutowy)
-
-**II 1989** — Punkty z książkami są w gminie wszędzie poza Zalesiem. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3909)
 
 **IX 2002** — Gazeta pisze, że wodociąg dotarł do Garska. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419)
 
@@ -495,6 +495,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Aemilius Hencke** — właściciel od 1777 roku
 
 **Jakob Nadal** — najpewniej właściciel w 1817 roku
+
+**Elvira Castner** — jego wnuczka, dentystka, założyła szkołę ogrodniczą dla kobiet
 
 **Tuisko Hermann Adolph Köhne von Wrancke-Deminski** — właściciel w połowie XIX wieku
 
