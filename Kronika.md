@@ -142,6 +142,10 @@ Woźnica August Hinkelmann z Rittersbergu chciał się ożenić z Charlotte Kr
 
 ## 1871–1918 · Majątek, który trudno było sprzedać
 
+### Dwór na licytacji
+
+W lutym 1865 roku sąd w Człuchowie ogłosił przymusową sprzedaż majątku Rittersberg. Wyceniono go na 50 734 [talary](https://adamzorib.github.io/czarne/slownik.html#talar). Licytacja miała się odbyć 18 września o jedenastej. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H5CX62GAQHJVAP2KLRH4A5GJTHOAWAM3?issuepage=11) Rok później sąd wyznaczył następny termin, na 1 października 1866 roku. Cena się nie zmieniła. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XQVKXHPQ3GGBAGM6C2YYHFEXRE5JPERZ?issuepage=13) Kto w końcu kupił majątek, ogłoszenia nie mówią.
+
 ### Bankierzy na pagórkach
 
 W 1874 roku mieszkał tu von Gostkowski, zastępca urzędnika stanu cywilnego. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) W 1885 roku Rittersberg kupił Oskar Julius von Livonius, urodzony w Czarnem. Zapłacił 126 tysięcy marek. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Już pod koniec 1888 roku majątek należał do spółdzielczego towarzystwa hipotecznego ze Szczecina, czyli banku pożyczającego pod zastaw ziemi. Bank wolałby pieniądze. Wyceniono mu te 485 hektarów na prawie 133 tysiące marek. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543) W marcu 1890 roku berlińska gazeta podała, że rozmowy o sprzedaży „dotąd nie doprowadziły do umowy”. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
@@ -202,6 +206,16 @@ Około 1900 roku chodził tędy geolog Günther Maas. Opisał łuk stromych wzg
 
 Kamienie zostawione przez lądolód między Olszanowem a Zalesiem. Fot. Günther Maas. [45](https://archive.org/details/bub_gb_zMw3AQAAMAAJ/page/n265/mode/1up)
 
+### Jedyna córka
+
+W 1907 roku Paul Finck z Rittersbergu wszedł do spółki, która miała w Człuchowie ubijać bydło i sprzedawać mięso. Wspólników było jedenastu. Większość miała majątki w okolicy, ale był wśród nich też handlarz bydła z [Debrzna](https://adamzorib.github.io/debrzno/). [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38)
+
+Wiosną 1911 roku Paul i Charlotte Finckowie ogłosili w gazecie zaręczyny jedynej córki, Erny. Narzeczony, Ernst Judel, pracował w sądzie w Człuchowie. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) W lutym 1913 roku gospodyni do Rittersbergu szukała już Marie Kuhse. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) Pasuje to do wykazu właścicieli, w którym Paul Finck jest do 1912 roku. [70](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+
+![Zaręczyny Erny Finck](assets/u_erna1911.webp)
+
+Paul i Charlotte Finckowie z Rittersbergu zawiadamiają o zaręczynach jedynej córki, maj 1911 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5)
+
 ### Licencja numer 379
 
 Oskar von Livonius miał Rittersberg najwyżej cztery lata. W tym czasie, w 1887 roku, urodził mu się tu syn Joachim Friedrich. [33](https://www.digitale-sammlungen.de/de/view/bsb11842135?page=361) Chłopiec został oficerem i nauczył się latać. 17 kwietnia 1913 roku na lotnisku w Halberstadt dostał licencję pilota numer 379. Egzamin zdał na dwupłatowcu marki Bristol. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
@@ -211,6 +225,14 @@ Oskar von Livonius miał Rittersberg najwyżej cztery lata. W tym czasie, w 18
 Joachim Friedrich von Livonius na liście niemieckich pilotów. Miejsce urodzenia: „Rittersberg (Westpr.)”. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 Zginął 15 listopada 1914 roku pod Gołdapią, w Prusach Wschodnich, jako porucznik pułku grenadierów. Miał 27 lat. Dwa lata później w Karpatach poległ jego młodszy brat Hans-Henning. [83](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n200/mode/1up) Czy Joachim latał na wojnie, źródła nie mówią.
+
+### Ogony do ziemi
+
+W lutym 1915 roku pan Kuhse z Rittersbergu chciał sprzedać trzy szlachetne konie. Miały po trzy lata, a po ojcu arabską krew. Jeden był gniady, z gwiazdką na czole, dwa pozostałe to ciemne siwki, dobrane w parę. Ogony sięgały im do ziemi. Chciał 4500 marek, najpewniej za wszystkie razem. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10) Czy ktoś je kupił, nie wiemy.
+
+![„3 edle Pferde”](assets/u_konie1915.webp)
+
+Po polsku: trzy szlachetne konie. Kuhse z Rittersbergu sprzedaje konie z ogonami do ziemi, luty 1915 roku. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10)
 
 ### Listy strat
 
@@ -228,7 +250,7 @@ Na początku lutego 1917 roku gazeta podała, że w Grodzisku i w [Olszanowie
 
 ### Czyja była ziemia?
 
-W 1922 roku właścicielem Rittersbergu był Walter Kuhse. [50](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Trzy czwarte ziemi w gminie należało do dwóch majątków, Rittersbergu i Adlig Hütten. Obok nich było pięć zwykłych gospodarstw. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W Zalesiu chłopskiej ziemi nie było wcale. W 1928 roku połączono je z [Gockowem](https://adamzorib.github.io/gockowo/) w jedną gminę. [59](https://www.territorial.de/pommern/schlocha/loosen.htm) [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
+W 1922 roku właścicielem Rittersbergu był Walter Kuhse. [50](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) Dwa lata wcześniej jego dwór szukał przez berlińską gazetę „doświadczonej i godnej zaufania” gospodyni. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QHWC2N3HE67FJJ5N5HF4F5KCO7Z7XPOC?issuepage=4) Trzy czwarte ziemi w gminie należało do dwóch majątków, Rittersbergu i Adlig Hütten. Obok nich było pięć zwykłych gospodarstw. [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers) W Zalesiu chłopskiej ziemi nie było wcale. W 1928 roku połączono je z [Gockowem](https://adamzorib.github.io/gockowo/) w jedną gminę. [59](https://www.territorial.de/pommern/schlocha/loosen.htm) [58](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/stegers)
 
 ### Szkoła za wsią
 
@@ -340,6 +362,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [86](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
 
+**18 IX 1865** — Pierwszy termin licytacji majątku. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H5CX62GAQHJVAP2KLRH4A5GJTHOAWAM3?issuepage=11)
+
 **1866** — Tkacz Siewert zostaje rozjemcą. [28](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=110)
 
 **1 X 1874** — Osady trafiają do urzędu stanu cywilnego w Gockowie. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
@@ -364,9 +388,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XII 1910** — Spis: 107 mieszkańców Grodziska. [48](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3)
 
+**V 1911** — Zaręczyny Erny Finck. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5)
+
 **17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [82](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 **1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [90](https://doi.org/10.5281/zenodo.18330751)
+
+**II 1915** — Trzy konie z ogonami do ziemi na sprzedaż. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10)
 
 **II 1917** — Gazeta podaje, że w Grodzisku jest pryszczyca. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
 
@@ -869,6 +897,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251) · PL  
    S. 1: zapowiedź wyborów uzupełniających, 231 uprawnionych, po raz pierwszy lokal w Breńsku. — Tekst rozpoznany maszynowo · XII 2026
+
+101. [Königlich Preußischer Staats-Anzeiger, 26 II 1865](https://www.deutsche-digitale-bibliothek.de/newspaper/item/H5CX62GAQHJVAP2KLRH4A5GJTHOAWAM3?issuepage=11) · DE  
+   s. 11: przymusowa sprzedaż majątku Rittersberg. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+102. [Königlich Preußischer Staats-Anzeiger, 20 III 1866](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XQVKXHPQ3GGBAGM6C2YYHFEXRE5JPERZ?issuepage=13) · DE  
+   s. 13: ponowna licytacja majątku Rittersberg — Tekst rozpoznany maszynowo · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 30 IV 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) · DE  
+   s. 38: spółka do uboju i sprzedaży bydła w Człuchowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+104. [Deutsche Tageszeitung (Berlin), 30 V 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) · DE  
+   s. 5: zaręczyny Erny Finck i Ernsta Judela. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+105. [Deutsche Tageszeitung (Berlin), 25 II 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) · DE  
+   s. 4: Marie Kuhse szuka gospodyni — Tekst rozpoznany maszynowo · XII 2026
+
+106. [Deutsche Tageszeitung (Berlin), 22 II 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/33PIXW3OSU2P6D4WZYQU3IKTB6AATYZM?issuepage=10) · DE  
+   s. 10: Kuhse sprzedaje trzy konie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+107. [Berliner Abendpost, 9 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QHWC2N3HE67FJJ5N5HF4F5KCO7Z7XPOC?issuepage=4) · DE  
+   s. 4: pani Kuhse szuka gospodyni — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
