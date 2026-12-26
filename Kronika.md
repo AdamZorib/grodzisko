@@ -180,6 +180,16 @@ Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [94](https
 
 19 lipca 1897 roku artyleria z poligonu w Czarnem strzelała ostrą amunicją. Granicę zamkniętego terenu wyznaczały między innymi Olszanowo, Grodzisko i Zalesie. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161) Trzy lata później znowu zamknięto drogi. Gazeta ostrzegała, żeby nie podnosić niewybuchów. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825)
 
+### Pięć dni za córkę
+
+Marie Sonnenberg, żona robotnika, miała w listopadzie 1897 roku odsiedzieć sześć dni w więzieniu. Skazał ją sąd w Człuchowie za uszkodzenie ciała. Zachorowało jej jednak dziecko. Do więzienia poszła więc jej matka, wdowa Karoline Butt z Zalesia. Przyjęto ją na podstawie wezwania dla córki. Że to nie ta kobieta, odkryto dopiero po pięciu dniach. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6) [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DHW5HEU2E6XGPAFWNUMP3EXZAUX4PYZQ?issuepage=2)
+
+![„Przez matczyną miłość na ławę oskarżonych”](assets/butt1898.webp)
+
+Wiadomość z Człuchowa o wdowie Butt z Zalesia. Gazeta z Królewca, 4 sierpnia 1898 roku. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6)
+
+W więziennych księgach była teraz nieprawda. Obie kobiety oskarżono o namawianie do fałszerstwa. Sąd w Chojnicach je uniewinnił. Prokurator się odwołał i ten sam sąd musiał zająć się sprawą jeszcze raz. Na początku sierpnia 1898 roku wdowa dostała trzy dni aresztu, bo podała dozorcy fałszywe nazwisko. Córkę znów uniewinniono. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6) Czy Marie musiała jeszcze iść do więzienia, nie wiemy.
+
 ### Prosię, które chodziło za panią
 
 W Rittersberger Hütte, najpewniej jednej z osad wokół Grodziska, mieszkali robotnicy Steinke. Mieli prosię, które jadło z ręki i chodziło za swoją panią. 9 czerwca 1898 roku zniknęło. Nazajutrz sprzedało je na targu w Człuchowie dwóch braci z Olszanowa. Przed sądem mówili, że kupili sześć prosiąt od Fincka z Grodziska i to jest jedno z nich. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
@@ -214,9 +224,13 @@ Jesienią 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełna po 
 
 W styczniu 1902 roku w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/) założono spółdzielczą gorzelnię. Do jej zarządu wszedł Paul Finck z Rittersbergu. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/VBZ5BSS6H5PS6MCFDKJSJP25KDHCYLP5?issuepage=27)
 
+W styczniu 1906 roku Finck szukał przez gazetę nauczycielki do domu. Musiała znać łacinę. Mógł to być też nauczyciel, byle z łaciną. Kogo mieli uczyć, ogłoszenie nie mówi. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DY225JAVBPCE42YCVU3MCYZCP4AZUVJB?issuepage=4)
+
 W 1907 roku Paul Finck z Rittersbergu wszedł do spółki, która miała w Człuchowie ubijać bydło i sprzedawać mięso. Wspólników było jedenastu. Większość miała majątki w okolicy, ale był wśród nich też handlarz bydła z [Debrzna](https://adamzorib.github.io/debrzno/). [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38)
 
 Wiosną 1911 roku Paul i Charlotte Finckowie ogłosili w gazecie zaręczyny jedynej córki, Erny. Narzeczony, Ernst Judel, pracował w sądzie w Człuchowie. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) W lutym 1913 roku gospodyni do Rittersbergu szukała już Marie Kuhse. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) W marcu w zarządzie gorzelni zamiast Fincka był Kuhse, nowy właściciel Rittersbergu. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Pasuje to do wykazu właścicieli, w którym Paul Finck jest do 1912 roku. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
+
+W lipcu 1913 roku gazeta podała cenę. Majątek miał około 1500 mórg. Finck zapłacił za niego kiedyś 125 tysięcy marek, a po dwudziestu latach sprzedał go za 350 tysięcy. Kupiec nazywał się w gazecie „Kus” i był rolnikiem z Pomorza. To najpewniej Kuhse. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3) [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ZTBZRKES56VOOLJ3OZ6H4CHXPY7UTYG?issuepage=1)
 
 ![Zaręczyny Erny Finck](assets/u_erna1911.webp)
 
@@ -388,6 +402,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VI 1898** — Znika oswojone prosię państwa Steinke. [91](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
 
+**VIII 1898** — Wdowa Butt z Zalesia dostaje trzy dni aresztu. Kiedy szła do więzienia za córkę, podała fałszywe nazwisko. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6)
+
 **X 1900** — Finck sprzedaje byki rasy holenderskiej. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
 
 **6 XI 1900** — Zalesie na sprzedaż. [46](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
@@ -401,6 +417,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1911** — Zaręczyny Erny Finck. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5)
 
 **17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [84](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
+
+**VII 1913** — Gazeta podaje cenę Rittersbergu: 350 tysięcy marek. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3)
 
 **1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [92](https://doi.org/10.5281/zenodo.18330751)
 
@@ -940,6 +958,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Deutscher Reichsanzeiger, 17 III 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) · DE  
    S. 40: nowy zarząd tej gorzelni, wpis z 5 marca. — Odczyt ze skanu · XII 2026
+
+112. [Königsberger Hartungsche Zeitung, 4 VIII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6) · DE  
+   S. 6, wiadomość z Człuchowa z 2 sierpnia: wdowa Karoline Butt z Richenwalde i jej córka Marie Sonnenberg. — Odczyt ze skanu · XII 2026
+
+113. [Bürger-Zeitung für Düsseldorf und Umgebung, 7 VIII 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DHW5HEU2E6XGPAFWNUMP3EXZAUX4PYZQ?issuepage=2) · DE  
+   S. 2, ta sama sprawa: „Richenwalde im Regierungsbezirk Marienwerder”, sąd w Człuchowie. — Odczyt ze skanu · XII 2026
+
+114. [Deutsche Tageszeitung, 26 I 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DY225JAVBPCE42YCVU3MCYZCP4AZUVJB?issuepage=4) · DE  
+   S. 4, ogłoszenie: „Eine des Lateinischen mächtige Erzieherin oder desgl. Hauslehrer sucht Finck auf Rittersberg, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+115. [Königsberger Hartungsche Zeitung, 18 VII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BSC5RNRWCGX5HYZZLEBZGRRL32NSIKJL?issuepage=3) · DE  
+   S. 3, sprzedaż Rittersbergu w powiecie człuchowskim: cena, wielkość i nabywca „Kus”. — Odczyt ze skanu · XII 2026
+
+116. [Saale-Zeitung, Halle, 19 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ZTBZRKES56VOOLJ3OZ6H4CHXPY7UTYG?issuepage=1) · DE  
+   S. 1, przedruk tej samej wiadomości. Tu cena 350 000 marek jest wyraźna. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
