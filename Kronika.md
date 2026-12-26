@@ -112,6 +112,8 @@ Właścicielem w połowie dziewiętnastego wieku był Tuisko Hermann Adolph Kö
 
 W 1846 roku zbudowano nowy kościół z belek i gliny. Nie miał wieży, a mały dzwon wisiał obok, w osobnej dzwonnicy. Pastor, który opisywał kościoły w całej prowincji, zanotował: „wnętrze ubogie”. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812/page/n269/mode/1up) Należeli do niego ewangelicy aż z Gwieździna. [21](https://www.digitale-sammlungen.de/de/view/bsb10014916?page=278) W 1853 roku wyszła tu za mąż córka właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
 
+W czerwcu 1860 roku gazeta podała, że książę regent mianował Köhnego von Wrancke-Deminskiego honorowym rycerzem zakonu joannitów. Do tego zakonu należała ewangelicka szlachta. Gazeta nazwała Köhnego też dyrektorem ziemstwa, czyli banku właścicieli ziemskich. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
+
 ### Ser na poziomie
 
 W 1846 roku ktoś opisał sąsiedni powiat chojnicki. O tamtejszym serze napisał, że jest coraz lepszy, ale zmienia się to powoli. Sera z Żuław raczej nie wyprze. Z delikatniejszymi serami z Pomorza mógłby wygrać, gdyby był tak dobry jak ten, który już się robi „w powiecie człuchowskim (w Rittersbergu)”. [83](https://archive.org/details/kpbc.umk.pl.Gromadzenie_POPC_004_41_HD_010_219029/page/n48/mode/1up)
@@ -148,7 +150,7 @@ W 1874 roku mieszkał tu von Gostkowski, zastępca urzędnika stanu cywilnego.
 
 Berlińska gazeta podaje, że rozmowy o sprzedaży Rittersbergu nic nie dały. [34](https://www.digitale-sammlungen.de/de/view/bsb11461083?page=543)
 
-Kupiec się w końcu znalazł. Od 1891 do 1912 roku gospodarował tu Paul Finck. [36](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=310) Zajmowały go konie. W 1895 roku dostał 25 marek nagrody za klacz, a trzy lata później publicznie prosił o cięższe ogiery. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231) Był też naczelnikiem okręgu w [Łoży](https://adamzorib.github.io/loza/). [37](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=200)
+Kupiec się w końcu znalazł. Od 1891 do 1912 roku gospodarował tu Paul Finck. [36](https://www.digitale-sammlungen.de/de/view/bsb11575917?page=310) Zajmowały go konie. W 1895 roku dostał 25 marek nagrody za klacz, a trzy lata później publicznie prosił o cięższe ogiery. [69](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html) [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_133_257374) [42](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_173_259231) W październiku 1900 roku sprzedawał też byki czystej rasy holenderskiej, gotowe do rozpłodu. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) Był też naczelnikiem okręgu w [Łoży](https://adamzorib.github.io/loza/). [37](https://www.digitale-sammlungen.de/de/view/bsb11734619?page=200)
 
 ![Cztery osady wśród pagórków](assets/mapa1874.webp)
 
@@ -157,6 +159,14 @@ Mapa sztabowa: Rittersberg, Hütten, Gertzberg i Richenwalde z cegielnią. [31
 ### Pastor z Rzeczenicy
 
 Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [86](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+
+### Posada dla siostry
+
+W grudniu 1896 roku Marie Topel z Grodziska dała ogłoszenie do gazety. Jej siostra od roku uczyła się na jakimś majątku. Nauka kończyła się 1 stycznia. Marie szukała dla niej stosownej posady. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) Kim była Marie i jak miała na imię siostra, nie wiemy.
+
+![„Marie Topel, Rittersberg”](assets/u_topel1896.webp)
+
+Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
 
 ### Armaty między wsiami
 
@@ -209,6 +219,10 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 Na listach z 1915 roku: Ernst Brandt, Robert Wolkenthin. Z 1917 roku: Adolf Straßburg. [89](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Gustav Schulz trafił na listy trzy razy, zawsze jako ranny: w grudniu 1916, w maju 1917 i w lipcu 1918 roku. Czy to wciąż ten sam człowiek, nie wiemy. [89](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Pryszczyca
+
+Na początku lutego 1917 roku gazeta podała, że w Grodzisku i w [Olszanowie](https://adamzorib.github.io/olszanowo/) stwierdzono pryszczycę. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) To bardzo zaraźliwa choroba krów, świń i owiec. Ile zwierząt zachorowało, gazeta nie napisała.
 
 ## 1918–1945 · Pięć gospodarstw, dwa majątki i mały dzwon
 
@@ -308,6 +322,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **24 V 1853** — Ślub córki właściciela. [27](https://www.digitale-sammlungen.de/de/view/bsb12031706?page=725)
 
+**VI 1860** — Gazeta: właściciel zostaje honorowym rycerzem zakonu joannitów. [90](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0)
+
 **19 VI 1863** — Umowa przedślubna woźnicy Hinkelmanna. [85](https://archive.org/details/pbc.gda.pl.Nr_26_1_74861)
 
 **1866** — Tkacz Siewert zostaje rozjemcą. [28](https://www.digitale-sammlungen.de/de/view/bsb10014938?page=110)
@@ -320,9 +336,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [38](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
+**XII 1896** — Marie Topel szuka posady dla siostry. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6)
+
 **19 VII 1897** — Ostre strzelanie w okolicy. [41](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
 
 **9 VI 1898** — Znika oswojone prosię państwa Steinke. [88](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77376693/page/n1)
+
+**X 1900** — Finck sprzedaje byki rasy holenderskiej. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6)
 
 **6 XI 1900** — Zalesie na sprzedaż. [44](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_260_260952)
 
@@ -333,6 +353,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 IV 1913** — Urodzony tu Livonius zostaje pilotem. [81](https://archive.org/details/jahrbuch-des-deutschen-luftfahrer-verbandes-1914/page/n137/mode/1up)
 
 **1914–1919** — Listy strat z wojny. Przy 3 nazwiskach słowo „nie żyje”. [89](https://doi.org/10.5281/zenodo.18330751)
+
+**II 1917** — Gazeta podaje, że w Grodzisku jest pryszczyca. [93](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5)
 
 **17 X 1928** — Zalesie i Gockowo w jednej gminie. [59](https://www.territorial.de/pommern/schlocha/loosen.htm)
 
@@ -792,6 +814,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 89. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 19 wpisów z miejscem Rittersberg, Kreis Schlochau, 13 różnych nazwisk z imieniem, 3 ze słowem „tot”. Także z przekręconą nazwą, na przykład Riffersberg. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+90. [„Danziger Zeitung”, Gdańsk, nr 636, 26 czerwca 1860](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81565436/page/n0) · DE  
+   Wiadomości urzędowe: Koehne von Wrancke-Deminski z Rittersbergu, powiat człuchowski, honorowym rycerzem zakonu joannitów — Odczyt ze skanu · XII 2026
+
+91. [„Der Gesellige”, Grudziądz, nr 286, 5 grudnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_286_257851/page/n6) · DE  
+   Ogłoszenie nr 2158: Marie Topel, Rittersberg, powiat człuchowski, szuka posady dla siostry — Odczyt ze skanu · XII 2026
+
+92. [„Der Gesellige”, Grudziądz, nr 248, 23 października 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_248_260927/page/n6) · DE  
+   Ogłoszenie: Finck, Rittersberg, powiat człuchowski, sprzedaje byki rasy holenderskiej — Odczyt ze skanu · XII 2026
+
+93. [„Die Presse”, Toruń, nr 29, 4 lutego 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_029_169998/page/n5) · DE  
+   Wykaz chorób zwierząt w rejencji: pryszczyca w Rittersbergu i Elsenau, powiat człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
