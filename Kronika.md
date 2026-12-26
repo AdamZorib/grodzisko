@@ -298,6 +298,10 @@ Na roli było gorzej. W 1967 roku zespół z Grodziska wykreślono z konkurs
 
 Jesienią 2001 roku gmina Rzeczenica zapowiadała wodociąg do Garska. Miał kosztować 180 tysięcy złotych. [95](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67611) We wrześniu 2002 roku gazeta pisała, że woda już tam jest. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67419) Potem budowano kanalizację dla Garska, Zalesia i trzech sąsiednich wsi, z dopłatą Unii Europejskiej. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Więcej w kronice [Olszanowa](https://adamzorib.github.io/olszanowo/).
 
+### „Świnie ocalały”
+
+W lutym 2005 roku w Zalesiu paliła się wielka chlewnia. Strażacy walczyli z ogniem kilkanaście godzin. „Świnie ocalały”, napisała gazeta. Chlewnia była jeszcze pusta. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Pięć lat później wieś miała nowe boisko. Zrobiono je na ugorze. Trzeba było przywieźć ponad sto wywrotek ziemi. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
+
 ### Byk i dzik
 
 Jesienią 2006 roku myśliwy polował po ciemku pod Garskiem. Chciał trafić dzika, trafił byka. „A gdyby w tym miejscu stał człowiek?” pytała właścicielka. Policja tłumaczyła, że myśliwy miał około siedemdziesięciu lat, ale i tak powinien był się upewnić, do czego strzela. Gazeta zapytała w tytule: „Torreador z «Dzika»?”, bo tak nazywało się koło łowieckie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81642)
@@ -310,13 +314,9 @@ W lipcu 2007 roku do Zalesia nie dojeżdżał żaden autobus, bo były wakacje
 
 Radnego wybrano w wyborach uzupełniających. [99](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252) Mieszkańcy Zalesia mieli wtedy po raz pierwszy głosować w [Breńsku](https://adamzorib.github.io/brensk/). Wcześniej musieli jechać do Rzeczenicy. [100](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82251)
 
-### „Świnie ocalały”
-
-W lutym 2005 roku w Zalesiu paliła się wielka chlewnia. Strażacy walczyli z ogniem kilkanaście godzin. „Świnie ocalały”, napisała gazeta. Chlewnia była jeszcze pusta. [71](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81770) Pięć lat później wieś miała nowe boisko. Zrobiono je na ugorze. Trzeba było przywieźć ponad sto wywrotek ziemi. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82625)
-
 ### Kamienie i błoto
 
-Lądolód zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
+Lądolód, który przywlókł wielki głaz, zostawił też robotę rolnikom. W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
 ### Dziś
 
