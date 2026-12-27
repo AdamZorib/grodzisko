@@ -174,7 +174,7 @@ Mapa sztabowa: Rittersberg, Hütten, Gertzberg i Richenwalde z cegielnią. [32
 
 ### Pastor z Rzeczenicy
 
-Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [89](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
+Kościół w Grodzisku obsługiwał pastor z Olszanowa. 1 listopada 1894 roku to się skończyło. W Rzeczenicy powstała nowa parafia i dołączono do niej kościoły w Rittersbergu i Gockowie. Odtąd wszystkie trzy miały wspólnego pastora. [89](https://archive.org/details/pbc.gda.pl.Nr_44_75146)
 
 ### Posada dla siostry
 
@@ -226,7 +226,7 @@ W listopadzie 1906 roku w Rittersbergu spłonęły stajnie i stodoła, pełn
 
 ### Żurawie na bagnach
 
-W 1907 roku leśniczy Vogel doniósł badaczom ptaków, że na bagnach w lesie koło Zalesia co roku gnieździ się kilka par żurawi. [51](https://archive.org/details/ornithologische321907deut)
+W 1907 roku leśniczy Vogel doniósł badaczom ptaków, że na bagnach w lesie koło Zalesia co roku gnieździ się kilka par żurawi. [51](https://archive.org/details/ornithologische321907deut) Vogel był tu już wcześniej. W listopadzie 1896 roku szukał przez gazetę chłopca, który uczyłby się ogrodnictwa i pracy w lesie. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_264_257827/page/n14) We wrześniu 1898 roku miał na sprzedaż trzy brązowe suki, wyżły o krótkiej sierści. Za każdą chciał 15 marek. [118](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_212_259272/page/n6)
 
 ### Ostatnie lata Paula Fincka
 
@@ -350,6 +350,12 @@ Radnego wybrano w wyborach uzupełniających. [101](https://bibliotekacyfrowa.e
 
 W 2008 roku gospodyni z Garska wynajęła firmę, żeby wykopała kamienie z jej pól. Gmina uważała, że ciężarówki niszczą drogę. Gospodyni odpowiadała, że drogę zepsuła glina, którą nawiozła gmina, i że sama wydała na naprawę ponad półtora tysiąca złotych. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492) Dwa lata później droga do Garska nadal była najgorętszym tematem zebrań. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633)
 
+### Sześćdziesiąt drzew
+
+Z Grodziska do [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) prowadzą dwie drogi obsadzone drzewami. W czerwcu 2026 roku radio podało, że ponad dwa lata wcześniej wycinano je i przycinano bez pozwolenia. Odkryli to mieszkańcy. Biegły policzył, że 16 drzew ścięto, 17 zniszczono, a 27 uszkodzono. [119](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/06/24/powiat-czluchowski-zaplaci-kare-za-nielegalna-wycinke-zniszczono-60-drzew/)
+
+Wójt Rzeczenicy wyznaczył powiatowi prawie 1,2 miliona złotych kary. Ponad 400 tysięcy z tego odłożono na pięć lat, bo część drzew może przeżyć. Starosta zamierzał się odwołać. [119](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/06/24/powiat-czluchowski-zaplaci-kare-za-nielegalna-wycinke-zniszczono-60-drzew/) Czym skończyła się ta sprawa, nie wiemy.
+
 ### Dziś
 
 Obie osady należą do sołectwa [Olszanowo](https://adamzorib.github.io/olszanowo/). [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82633) Na koniec 2025 roku w Garsku mieszkały 24 osoby, w Grodzisku 13. [78](https://rada.rzeczenica.pl/pliki/rzeczenica/zalaczniki/644/raport-o-stanie-gminy-rzeczenica-za-2025-rok-1.pdf#page=7) W 1992 roku na cmentarzu w Grodzisku rosły konwalie i barwinek, ale nagrobki były już usunięte. Najstarszy, o którym wiadomo, miał datę 1873. Zostało sto dwadzieścia metrów fundamentów muru. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
@@ -408,6 +414,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 XI 1894** — Grodzisko i Zalesie w nowej parafii w Rzeczenicy. [40](https://www.digitale-sammlungen.de/de/view/bsb11575920?page=760)
 
+**XI 1896** — Leśniczy Vogel szuka ucznia do ogrodu i lasu. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_264_257827/page/n14)
+
 **19 VII 1897** — Ostre strzelanie w okolicy. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
 
 **VIII 1898** — Wdowa Butt z Zalesia dostaje trzy dni aresztu. Kiedy szła do więzienia za córkę, podała fałszywe nazwisko. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6)
@@ -453,6 +461,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 2007** — W wakacje do Zalesia nie jedzie żaden autobus. [101](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82252)
 
 **1 II 2008** — Spór o drogę. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82492)
+
+**VI 2026** — Kara dla powiatu za drzewa przy drogach do Grodziska. [119](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/06/24/powiat-czluchowski-zaplaci-kare-za-nielegalna-wycinke-zniszczono-60-drzew/)
 
 ## Liczby, nazwy, osoby
 
@@ -975,6 +985,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 116. [Saale-Zeitung, Halle, 19 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7ZTBZRKES56VOOLJ3OZ6H4CHXPY7UTYG?issuepage=1) · DE  
    S. 1, przedruk tej samej wiadomości. Tu cena 350 000 marek jest wyraźna. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [„Der Gesellige”, Grudziądz, nr 264, 8 XI 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_264_257827/page/n14) · DE  
+   Vogel, „Richenwalde b. Stegers”, szuka ucznia do ogrodu i lasu. — Odczyt ze skanu · XII 2026
+
+118. [„Der Gesellige”, Grudziądz, nr 212, 10 IX 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_212_259272/page/n6) · DE  
+   Leśniczy Vogel z Zalesia sprzedaje trzy psy myśliwskie. — Odczyt ze skanu · XII 2026
+
+119. [Radio Gdańsk, 24 VI 2026](https://radiogdansk.pl/wiadomosci/region/kaszuby/2026/06/24/powiat-czluchowski-zaplaci-kare-za-nielegalna-wycinke-zniszczono-60-drzew/) · PL  
+   Kara dla powiatu człuchowskiego za wycinkę i przycinanie drzew przy dwóch drogach z Rzeczenicy do Grodziska. — Strona internetowa · XII 2026
 
 ## O opracowaniu
 
