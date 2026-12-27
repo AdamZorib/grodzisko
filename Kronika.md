@@ -186,7 +186,7 @@ Marie szuka posady dla siostry. Rittersberg to dawna nazwa Grodziska. [94](https
 
 ### Armaty między wsiami
 
-19 lipca 1897 roku artyleria z poligonu w Czarnem strzelała ostrą amunicją. Granicę zamkniętego terenu wyznaczały między innymi Olszanowo, Grodzisko i Zalesie. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161) Trzy lata później znowu zamknięto drogi. Gazeta ostrzegała, żeby nie podnosić niewybuchów. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825)
+Na 19 lipca 1897 roku gazeta zapowiedziała ostre strzelanie artylerii z poligonu w Czarnem. Granicę zagrożonego terenu wyznaczały między innymi Olszanowo, Grodzisko i Zalesie. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161) Trzy lata później wojsko zapowiedziało następne strzelanie, koło Olszanowa i Zalesia. Drogi miały być zamknięte, a niewybuchów nie wolno było dotykać. [45](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_151_260825)
 
 ### Pięć dni za córkę
 
@@ -234,7 +234,7 @@ W styczniu 1902 roku w [Gwieździnie](https://adamzorib.github.io/gwiezdzin/) 
 
 W styczniu 1906 roku Finck szukał przez gazetę nauczycielki do domu. Musiała znać łacinę. Mógł to być też nauczyciel, byle z łaciną. Kogo mieli uczyć, ogłoszenie nie mówi. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DY225JAVBPCE42YCVU3MCYZCP4AZUVJB?issuepage=4)
 
-W 1907 roku Paul Finck z Rittersbergu wszedł do spółki, która miała w Człuchowie ubijać bydło i sprzedawać mięso. Wspólników było jedenastu. Większość miała majątki w okolicy, ale był wśród nich też handlarz bydła z [Debrzna](https://adamzorib.github.io/debrzno/). [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38)
+W 1907 roku Paul Finck z Rittersbergu wszedł do spółki, która miała w Człuchowie ubijać bydło i sprzedawać mięso. Wspólników było jedenastu. Większość miała majątki w okolicy, ale był wśród nich też handlarz bydła z [Debrzna](https://adamzorib.github.io/debrzno/). [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7JV2UB27O5OXYINVAPNBTEMPKEN5D2KN?issuepage=38) Do tej spółki należała potem wielka rzeźnia w [Ględowie](https://adamzorib.github.io/gledowo/#rzeznia1910).
 
 Wiosną 1911 roku Paul i Charlotte Finckowie ogłosili w gazecie zaręczyny jedynej córki, Erny. Narzeczony, Ernst Judel, pracował w sądzie w Człuchowie. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/53IM24LWDQRRN2BOB5CJAKX4JKIO2GK3?issuepage=5) W lutym 1913 roku gospodyni do Rittersbergu szukała już Marie Kuhse. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XRRRBYFUK6455KFBZCNHQHSDTSUYBVDQ?issuepage=4) W marcu w zarządzie gorzelni zamiast Fincka był Kuhse, nowy właściciel Rittersbergu. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5S7KWUGCHLMZK7QC7U52QNXTGLAMFHVG?issuepage=40) Pasuje to do wykazu właścicieli, w którym Paul Finck jest do 1912 roku. [72](https://poewangelicku.pl/przewodnik/dziedzictwo/grodzisko-cmentarz.html)
 
@@ -416,7 +416,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XI 1896** — Leśniczy Vogel szuka ucznia do ogrodu i lasu. [117](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_264_257827/page/n14)
 
-**19 VII 1897** — Ostre strzelanie w okolicy. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
+**19 VII 1897** — Zapowiedź ostrego strzelania w okolicy. [43](https://archive.org/details/pbc.gda.pl.X_533_2_1897_nr161)
 
 **VIII 1898** — Wdowa Butt z Zalesia dostaje trzy dni aresztu. Kiedy szła do więzienia za córkę, podała fałszywe nazwisko. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/P7CAG7KCK4HVBLLMQTBJ5SQMKEBAJHV3?issuepage=6)
 
@@ -997,4 +997,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. To, że „Grodzisko” z 1521 roku leżało przy młynie w Krępsku, jest naszym wnioskiem z mapy. Tak samo to, że właścicielką była Izabela Czartoryska z Puław. Dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat 1934–1935, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część drobnych druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. To, że „Grodzisko” z 1521 roku leżało przy młynie w Krępsku, jest naszym wnioskiem z mapy. Tak samo to, że właścicielką była Izabela Czartoryska z Puław. Dzisiejsi mieszkańcy występują bez nazwisk. Okładka to fragment mapy 1∶25 000 z lat 1934–1935, Archiwum Map WIG. Mapa Schroettera pochodzi ze zbioru Davida Rumseya. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Grodziska, w: Ziemia Czarne, https://adamzorib.github.io/grodzisko/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
